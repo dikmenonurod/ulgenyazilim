@@ -249,7 +249,7 @@ p{margin:0}a{color:inherit}
 .bill button[aria-pressed=true]{background:var(--em);color:#fff}
 .bill small{font-weight:700;color:var(--em2);margin-left:4px}.bill button[aria-pressed=true] small{color:#d6f5e8}
 .segd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin:18px 0 22px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
-.segd p{color:var(--ink2);max-width:70ch}
+.segd p{color:var(--ink2)}.segd .ex{font-size:15px;padding:10px 12px;border-radius:10px;background:var(--mint);color:var(--ink)}.segd .ex b{color:var(--em2)}
 .plans{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
 .plan{padding:26px;display:flex;flex-direction:column;gap:14px;position:relative}
 .plan.top{border:2px solid var(--em);box-shadow:0 24px 48px -26px rgba(10,138,95,.45)}
@@ -281,7 +281,7 @@ p{margin:0}a{color:inherit}
   </div>
   <div class="segd" id="segd"></div>
   <div class="grid plans" id="plans"></div>
-  <p class="note" style="margin-top:14px">Fiyatlar örnektir ve KDV hariç gösterilir; SITE_DATA.saas listesinden güncellenir. Yıllık ödemede 12 ay, 10 ay ücretine kullanılır.</p>
+  <p class="note" style="margin-top:14px">Fiyatlar KDV hariçtir. Yıllık ödemede 12 ay, 10 ay ücretine kullanılır. Kurulum, veri aktarımı ve yerinde eğitim ayrıca tekliflendirilir.</p>
   <div class="card ent"><div><h3 style="color:#fff">Kurumsal kurulum, tanıtım ve özel fiyat</h3><p>Çok şirketli yapılar, özel entegrasyon (Logo, Mikro, ERP) ve yerinde kurulum için bizimle iletişime geçin; ihtiyacınıza göre paket hazırlayalım.</p></div><div class="acts"><button class="btn" type="button" data-randevu="">Tanıtım randevusu al</button><a class="btn gh" href="#iletisim" data-demo="YAPIOS SaaS Üyeliği">İletişime geçin</a></div></div>
 </div></section>
 
@@ -469,22 +469,22 @@ const SITE_DATA = {
   saas: {
     slots: ["10:00","11:00","13:30","14:30","15:30","16:30"],
     segments: [
-      {id:"taseron",name:"Taşeron",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/taseron",desc:"Hakediş, puantaj, iş programı ve malzeme takibini sahadan telefonla yönetin.",
-        plans:[{name:"Başlangıç",who:"Tek ekip, küçük işler",monthly:1490,features:["1 aktif şantiye","3 kullanıcı","Hakediş ve puantaj","Mobil saha uygulaması"]},
-               {name:"Profesyonel",who:"Birden fazla iş yürüten ekipler",monthly:2990,features:["5 aktif şantiye","10 kullanıcı","İş programı ve ilerleme %","Malzeme ve fire takibi","Excel / PDF raporlar"]},
-               {name:"Premium",who:"Büyüyen taşeron firmalar",monthly:5490,top:true,features:["Sınırsız şantiye","25 kullanıcı","Müteahhit ile ortak hakediş onayı","Logo / Mikro entegrasyonu","Öncelikli destek ve eğitim"]}]},
-      {id:"muteahhit",name:"Müteahhit",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/muteahhit",desc:"Proje maliyet simülasyonu, taşeron sözleşmeleri, nakit akışı ve daire satış takibi tek panelde.",
-        plans:[{name:"Başlangıç",who:"Tek projeli müteahhitler",monthly:2490,features:["1 proje","5 kullanıcı","Maliyet ve bütçe takibi","Taşeron hakediş onayı"]},
-               {name:"Profesyonel",who:"Eş zamanlı birkaç proje",monthly:4990,features:["3 proje","15 kullanıcı","2D maliyet simülasyonu","Nakit akışı ve sapma uyarıları","Daire / bağımsız bölüm satış takibi"]},
-               {name:"Premium",who:"Kurumsallaşan müteahhitler",monthly:8990,top:true,features:["Sınırsız proje","40 kullanıcı","3D bina ve maliyet simülasyonu","Yönetici panoları ve raporlama","Öncelikli destek ve yerinde eğitim"]}]},
-      {id:"firma",name:"İnşaat firması",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios",desc:"Çok projeli inşaat şirketleri için ERP entegrasyonlu, 3D simülasyonlu kurumsal yönetim platformu.",
-        plans:[{name:"Kurumsal Başlangıç",who:"Orta ölçekli firmalar",monthly:4990,features:["5 proje","25 kullanıcı","Satın alma ve stok","Taşeron ve hakediş yönetimi"]},
-               {name:"Kurumsal Pro",who:"Çok şantiyeli firmalar",monthly:9990,features:["15 proje","75 kullanıcı","3D/2D maliyet simülasyonu","Rol ve onay akışları","API erişimi"]},
-               {name:"Premium Kurumsal",who:"Grup şirketleri",monthly:17990,top:true,features:["Sınırsız proje ve kullanıcı","Logo / Mikro / ERP entegrasyonu","Özel geliştirme saatleri","Atanmış danışman, SLA destek","Agile & Jira ekip eğitimi"]}]},
-      {id:"emlak",name:"Emlak sitesi",demoUrl:"https://demo.ulgenyasilim.com.tr/emlak",desc:"Emlak ofisleri ve inşaat projeleri için ilan sitesi, proje tanıtım sayfaları ve müşteri takibi (CRM).",
-        plans:[{name:"Vitrin",who:"Tek ofis",monthly:990,features:["Kendi alan adınızda site","50 ilan","WhatsApp ve form talepleri","Mobil uyumlu tasarım"]},
-               {name:"Ofis Pro",who:"Büyüyen emlak ofisleri",monthly:1990,features:["500 ilan","5 danışman hesabı","Müşteri ve randevu takibi (CRM)","SEO ve Google haritası"]},
-               {name:"Premium Portal",who:"Proje satışı yapan firmalar",monthly:3990,top:true,features:["Sınırsız ilan","Proje tanıtım sayfaları ve 3D tur","Daire satış durumu tablosu","Sosyal medya entegrasyonu","Öncelikli destek"]}]}
+      {id:"taseron",example:"12 kişilik kaba inşaat ekibi, 3 şantiyede günlük puantaj ve aylık hakediş → Profesyonel paket, yıllık ₺27.900 (ayda ≈ ₺2.325).",name:"Taşeron",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/taseron",desc:"Hakediş, puantaj, iş programı ve malzeme takibini sahadan telefonla yönetin.",
+        plans:[{name:"Başlangıç",who:"Tek ekip, küçük işler",monthly:1290,features:["1 aktif şantiye","3 kullanıcı","Hakediş ve puantaj","Mobil saha uygulaması"]},
+               {name:"Profesyonel",who:"Birden fazla iş yürüten ekipler",monthly:2790,features:["5 aktif şantiye","10 kullanıcı","İş programı ve ilerleme %","Malzeme ve fire takibi","Excel / PDF raporlar"]},
+               {name:"Premium",who:"Büyüyen taşeron firmalar",monthly:4990,top:true,features:["Sınırsız şantiye","25 kullanıcı","Müteahhit ile ortak hakediş onayı","Logo / Mikro entegrasyonu","Öncelikli destek ve eğitim"]}]},
+      {id:"muteahhit",example:"24 daireli konut projesi, 14 aylık şantiye, 9 taşeron → Profesyonel paket, yıllık ₺69.900 (ayda ≈ ₺5.825).",name:"Müteahhit",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/muteahhit",desc:"Proje maliyet simülasyonu, taşeron sözleşmeleri, nakit akışı ve daire satış takibi tek panelde.",
+        plans:[{name:"Başlangıç",who:"Tek projeli müteahhitler",monthly:3490,features:["1 proje","5 kullanıcı","Maliyet ve bütçe takibi","Taşeron hakediş onayı"]},
+               {name:"Profesyonel",who:"Eş zamanlı birkaç proje",monthly:6990,features:["3 proje","15 kullanıcı","2D maliyet simülasyonu","Nakit akışı ve sapma uyarıları","Daire / bağımsız bölüm satış takibi"]},
+               {name:"Premium",who:"Kurumsallaşan müteahhitler",monthly:12990,top:true,features:["Sınırsız proje","40 kullanıcı","3D bina ve maliyet simülasyonu","Yönetici panoları ve raporlama","Öncelikli destek ve yerinde eğitim"]}]},
+      {id:"firma",example:"Aynı anda 3 proje (2 konut sitesi + 1 ticari blok), 60 kullanıcı, Logo entegrasyonu → Kurumsal Pro, yıllık ₺189.900.",name:"İnşaat firması",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios",desc:"Çok projeli inşaat şirketleri için ERP entegrasyonlu, 3D simülasyonlu kurumsal yönetim platformu.",
+        plans:[{name:"Kurumsal Başlangıç",who:"Orta ölçekli firmalar",monthly:9990,features:["5 proje","25 kullanıcı","Satın alma ve stok","Taşeron ve hakediş yönetimi"]},
+               {name:"Kurumsal Pro",who:"Çok şantiyeli firmalar",monthly:18990,features:["15 proje","75 kullanıcı","3D/2D maliyet simülasyonu","Rol ve onay akışları","API erişimi"]},
+               {name:"Premium Kurumsal",who:"Grup şirketleri",monthly:34990,top:true,features:["Sınırsız proje ve kullanıcı","Logo / Mikro / ERP entegrasyonu","Özel geliştirme saatleri","Atanmış danışman, SLA destek","Agile & Jira ekip eğitimi"]}]},
+      {id:"emlak",example:"5 danışmanlı ofis, 300 aktif ilan ve 2 inşaat projesinin satış sayfası → Ofis Pro, yıllık ₺14.900.",name:"Emlak sitesi",demoUrl:"https://demo.ulgenyasilim.com.tr/emlak",desc:"Emlak ofisleri ve inşaat projeleri için ilan sitesi, proje tanıtım sayfaları ve müşteri takibi (CRM).",
+        plans:[{name:"Vitrin",who:"Tek ofis",monthly:690,features:["Kendi alan adınızda site","50 ilan","WhatsApp ve form talepleri","Mobil uyumlu tasarım"]},
+               {name:"Ofis Pro",who:"Büyüyen emlak ofisleri",monthly:1490,features:["500 ilan","5 danışman hesabı","Müşteri ve randevu takibi (CRM)","SEO ve Google haritası"]},
+               {name:"Premium Portal",who:"Proje satışı yapan firmalar",monthly:2990,top:true,features:["Sınırsız ilan","Proje tanıtım sayfaları ve 3D tur","Daire satış durumu tablosu","Sosyal medya entegrasyonu","Öncelikli destek"]}]}
     ]
   },
   trainings: [
@@ -567,7 +567,7 @@ let seg=SITE_DATA.saas.segments[0].id,bill="m";
 const money=n=>"₺"+n.toLocaleString("tr-TR");
 function renderSaas(){const S=SITE_DATA.saas.segments.find(x=>x.id===seg);
   $("#segs").innerHTML=SITE_DATA.saas.segments.map(x=>`<button role="tab" aria-pressed="${x.id===seg}" data-seg="${x.id}">${esc(x.name)}</button>`).join("");
-  $("#segd").innerHTML=`<p><b style="color:var(--ink)">${esc(S.name)}:</b> ${esc(S.desc)}</p>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">${esc(S.name)} demosunu aç ↗</a>`:""}`;
+  $("#segd").innerHTML=`<div style="display:grid;gap:8px;max-width:76ch"><p><b style="color:var(--ink)">${esc(S.name)}:</b> ${esc(S.desc)}</p>${S.example?`<p class="ex"><b>Örnek proje:</b> ${esc(S.example)}</p>`:""}</div>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">${esc(S.name)} demosunu aç ↗</a>`:""}`;
   $("#plans").innerHTML=S.plans.map(pl=>{const mo=bill==="m"?pl.monthly:Math.round(pl.monthly*10/12);const total=pl.monthly*10;
     return `<article class="card plan${pl.top?" top":""}">${pl.top?`<span class="badge">Premium üyelik</span>`:""}<h3>${esc(pl.name)}</h3><p class="note" style="font-size:15px">${esc(pl.who)}</p><div class="price"><b>${money(mo)}</b><span>/ ay</span></div><div class="sub">${bill==="y"?`Yıllık ${money(total)} olarak faturalanır`:`Yıllık ödemede ${money(Math.round(pl.monthly*10/12))} / ay`}</div><ul>${pl.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="acts"><button class="btn ${pl.top?"pri":""}" type="button" data-randevu="${esc(S.id)}" data-plan="${esc(pl.name)}">Randevu oluştur</button>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">Demoyu incele</a>`:""}</div></article>`}).join("")}
 $("#segs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;seg=b.dataset.seg;renderSaas()});
