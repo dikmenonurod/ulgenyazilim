@@ -66,6 +66,48 @@ Hazırlanma: Aralık 2026 · Kur varsayımı: 1 USD ≈ 50 TL (Ekim 2026 sonu ~4
 3. **Kurulum ücreti:** Veri aktarımı, ERP entegrasyonu ve yerinde eğitim ayrı kalem olarak tekliflendirilmeli (sitede belirtildi).
 4. **Karşılaştırmalı reklam:** Rakip adları sitede kullanılmadı; Türkiye'de karşılaştırmalı reklam kurallara bağlıdır. Bu analiz iç kullanım içindir.
 
+
+## 5. Eğitim, danışmanlık ve dijital hizmetler
+
+### Piyasa verileri
+
+| Hizmet | Piyasa | Kaynak |
+|---|---|---|
+| PSM (Scrum.org) canlı sınıf | Genelde 999–1.450 $; çevrimiçi kendi hızında 279 $. Örnek sınıflar 700 $, 820–1.695 € | thedigitalprojectmanager.com, scrum.org |
+| Kurumsal web sitesi (TR, 2026) | Ortalama 17.000 – 122.000 ₺ | karekod.org |
+| E-ticaret sitesi (Armut ortalaması) | 5.000 – 45.000 ₺ (kapsam büyüdükçe çok daha yüksek) | armut.com |
+| Sosyal medya yönetimi (TR) | Freelancer 5.000 ₺/ay → kurumsal ajans 80.000 ₺+/ay; çoğu 3–6 ay sözleşme | braverytechnology.com |
+| Bulut adisyon / POS | Adisyo Lite 25 $/ay (≈1.250 ₺) | capterra.com |
+
+### Önerilen fiyatlar (KDV hariç)
+
+| Kategori | Paket | Fiyat | Konum |
+|---|---|---|---|
+| Eğitim | Agile & Scrum Temelleri (2 gün) | 14.900 ₺ / kişi | Global PSM sınıflarının (≈35–70 bin ₺) çok altında; sınav ücreti hariç |
+| | Jira Atölye (1 gün) | 6.900 ₺ / kişi | |
+| | İş Akışı Otomasyonu (4 saat, online) | 4.900 ₺ / kişi | |
+| | Dijitalleşme ve Otomasyon (5 saat) | 5.900 ₺ / kişi | |
+| | Kurum içi grup (2 gün, 15 kişi) | 119.000 ₺ | Kişi başı ≈7.900 ₺; ek kişi 5.900 ₺ |
+| Danışmanlık | Agile koçluk günü | 22.500 ₺ / gün | |
+| | 3 aylık dönüşüm programı | 240.000 ₺'den | |
+| | Jira kurulum & otomasyon | 45.000 ₺'den | |
+| Web | Kurumsal site | 39.900 ₺ + isteğe bağlı bakım 1.490 ₺/ay | Piyasa ortalamasının orta-alt bandı |
+| | E-ticaret | 89.900 ₺'den + bakım 2.990 ₺/ay | Entegrasyonlu projeler için |
+| | Özel yazılım | 2.400 ₺ / saat veya proje | |
+| Sosyal medya | Başlangıç / Büyüme / Kurumsal | 12.900 / 24.900 / 44.900 ₺ / ay | Freelancer ile kurumsal ajans arası; min. 3 ay |
+| Otel & POS | Adisyon & POS / Otel PMS+POS / Premium | 1.490 / 4.990 / 9.990 ₺ / ay | Adisyo ile aynı bant; otel modülleri ek değer |
+
+### Ücretsiz deneme
+Tüm YAPIOS paketleri ve Otel/POS paketleri 14 gün ücretsiz, kredi kartı istenmeden. Talep sitede formla alınır ve WhatsApp ile iletilir.
+
+### Ek kaynaklar
+- Scrum kursları ve PSM fiyatları: https://thedigitalprojectmanager.com/tr/proje-yonetimi/2026da-yetkinliklerinizi-gelistirecek-en-iyi-20-scrum-kursu/
+- Scrum.org örnek sınıf: https://www.scrum.org/node/103372
+- Web sitesi fiyatları 2026: https://www.karekod.org/blog/web-site-fiyati/
+- E-ticaret sitesi fiyatları: https://armut.com/fiyatlari/e-ticaret-sitesi-yapimi_59697
+- Sosyal medya yönetimi fiyatları: https://braverytechnology.com/tr/sosyal-medya-yonetimi-fiyatlari/
+- Adisyo: https://www.capterra.com/p/10049581/Adisyo/
+
 ## Kaynaklar
 
 - KamuPro fiyatları: https://www.capterra.com/p/10037308/KamuPro/

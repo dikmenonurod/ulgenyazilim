@@ -65,7 +65,7 @@ p{margin:0}a{color:inherit}
 <header class="nav"><div class="wrap">
   <a class="brand" href="#top" aria-label="Ülgen Yazılım ana sayfa"><span class="logo"><svg viewBox="10 20 200 104" width="46" height="34"><use href="#ram"/></svg></span><span><b>ULGEN <span>YAZILIM</span></b><small>2008'den beri • Ordu</small></span></a>
   <nav class="menu" id="menu">
-    <a href="#hakkimizda">Hakkımızda</a><a href="#tarihce">Tarihçe</a><a href="#cozumler">Çözümler</a><a href="#fiyatlar">Fiyatlar</a><a href="#egitim">Eğitimler</a><a href="#referanslar">Referanslar</a><a href="#iletisim">İletişim</a>
+    <a href="#hakkimizda">Hakkımızda</a><a href="#tarihce">Tarihçe</a><a href="#cozumler">Çözümler</a><a href="#fiyatlar">Fiyatlar</a><a href="#hizmetler">Hizmetler</a><a href="#egitim">Takvim</a><a href="#referanslar">Referanslar</a><a href="#iletisim">İletişim</a>
   </nav>
   <div style="display:flex;gap:10px"><a class="btn pri cta" href="#iletisim" data-demo="">Demo talep et</a><button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">☰</button></div>
 </div></header>
@@ -260,6 +260,7 @@ p{margin:0}a{color:inherit}
 .plan ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:9px;font-size:15px;color:var(--ink2)}
 .plan li{padding-left:26px;position:relative}.plan li::before{content:"";position:absolute;left:3px;top:.35em;width:13px;height:7px;border-left:2.5px solid var(--em);border-bottom:2.5px solid var(--em);transform:rotate(-45deg)}
 .plan .acts{display:grid;gap:8px;margin-top:auto;padding-top:8px}
+.trialbar{margin-top:18px;display:inline-block;padding:10px 16px;border-radius:12px;background:#fff;border:1px dashed var(--em);color:var(--ink2);font-size:15px}.trialbar b{color:var(--em2)}
 .ent{margin-top:22px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:linear-gradient(120deg,var(--sage),#2f6a57);color:#fff;border:0}
 .ent p{color:#dcefe7;margin-top:6px}.ent .acts{display:flex;flex-wrap:wrap;gap:10px}
 .ent .btn{background:#fff;color:var(--sage);border-color:#fff}.ent .btn.gh{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
@@ -275,6 +276,7 @@ p{margin:0}a{color:inherit}
   <span class="kick">YAPIOS SaaS üyelikleri</span>
   <h2>İnşaat ve emlak sektörü için aylık ve yıllık paketler</h2>
   <p class="lead">Taşeron, müteahhit, inşaat firması veya emlak sitesi; işinize uygun paketi seçin, demoyu inceleyin ve birebir tanıtım için randevu oluşturun.</p>
+  <div class="trialbar"><b>Tüm paketler 14 gün ücretsiz.</b> Kredi kartı istemiyoruz; deneme bitince paketi seçerseniz verileriniz aynen kalır.</div>
   <div class="pctl">
     <div class="filters" id="segs" role="tablist" aria-label="Segment"></div>
     <div class="bill" id="bill" aria-label="Faturalama dönemi"><button data-b="m" aria-pressed="true">Aylık</button><button data-b="y" aria-pressed="false">Yıllık <small>2 ay hediye</small></button></div>
@@ -283,6 +285,29 @@ p{margin:0}a{color:inherit}
   <div class="grid plans" id="plans"></div>
   <p class="note" style="margin-top:14px">Fiyatlar KDV hariçtir. Yıllık ödemede 12 ay, 10 ay ücretine kullanılır. Kurulum, veri aktarımı ve yerinde eğitim ayrıca tekliflendirilir.</p>
   <div class="card ent"><div><h3 style="color:#fff">Kurumsal kurulum, tanıtım ve özel fiyat</h3><p>Çok şirketli yapılar, özel entegrasyon (Logo, Mikro, ERP) ve yerinde kurulum için bizimle iletişime geçin; ihtiyacınıza göre paket hazırlayalım.</p></div><div class="acts"><button class="btn" type="button" data-randevu="">Tanıtım randevusu al</button><a class="btn gh" href="#iletisim" data-demo="YAPIOS SaaS Üyeliği">İletişime geçin</a></div></div>
+</div></section>
+
+<!-- HİZMET & EĞİTİM FİYATLARI -->
+<style>
+.svtabs{margin:28px 0 22px}
+.svgrid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.sv{padding:24px;display:flex;flex-direction:column;gap:12px}
+.sv .pr{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.sv .pr b{font:800 clamp(26px,2.8vw,32px) "Plus Jakarta Sans",sans-serif;white-space:nowrap}.sv .pr span{color:var(--mute);font-size:14px}
+.sv ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:15px;color:var(--ink2)}
+.sv li{padding-left:24px;position:relative}.sv li::before{content:"";position:absolute;left:3px;top:.4em;width:12px;height:6px;border-left:2.5px solid var(--em);border-bottom:2.5px solid var(--em);transform:rotate(-45deg)}
+.sv .acts{margin-top:auto;padding-top:6px;display:grid;gap:8px}
+.svnote{margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--mint);color:var(--ink);font-size:15px}
+@media(max-width:1000px){.svgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.svgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="hizmetler"><div class="wrap">
+  <span class="kick">Eğitim, danışmanlık ve dijital hizmetler</span>
+  <h2>Şeffaf fiyatlarla eğitim ve hizmet paketleri</h2>
+  <p class="lead">Agile/Scrum ve Jira eğitimleri, dönüşüm danışmanlığı, web ve e-ticaret, sosyal medya ve otel/POS sistemleri için başlangıç fiyatları. Kapsamınıza göre net teklif hazırlıyoruz.</p>
+  <div class="filters svtabs" id="svtabs" role="tablist" aria-label="Hizmet kategorisi"></div>
+  <div class="grid svgrid" id="svgrid"></div>
+  <p class="svnote" id="svnote"></p>
+  <p class="note" style="margin-top:10px">Fiyatlar KDV hariç başlangıç fiyatlarıdır. Yüz yüze eğitimlerde Ordu dışı yol ve konaklama ayrıca faturalanır.</p>
 </div></section>
 
 <!-- EĞİTİM TAKVİMİ -->
@@ -487,11 +512,33 @@ const SITE_DATA = {
                {name:"Premium Portal",who:"Proje satışı yapan firmalar",monthly:2990,top:true,features:["Sınırsız ilan","Proje tanıtım sayfaları ve 3D tur","Daire satış durumu tablosu","Sosyal medya entegrasyonu","Öncelikli destek"]}]}
     ]
   },
+  services: [
+    {id:"egitim",name:"Agile & Jira eğitimleri",note:"Kurum içi eğitimlerde içerik, şirketinizin gerçek projeleri ve Jira ortamı üzerinden uyarlanır. Katılımcılara sertifika verilir.",items:[
+      {name:"Agile & Scrum Temelleri",price:14900,unit:"kişi · 2 gün (14 saat)",features:["Scrum rolleri, olayları ve artefaktları","Sprint planlama ve retrospektif simülasyonu","PSM I sınavına hazırlık notları","Açık sınıf, online veya Ordu"],cta:"egitim"},
+      {name:"Jira Nasıl Kullanılır? Atölye",price:6900,unit:"kişi · 1 gün (6 saat)",features:["Proje, pano ve iş akışı kurulumu","Filtreler, JQL ve raporlar","Temel otomasyon kuralları","Uygulamalı, kendi hesabınızda"],cta:"egitim"},
+      {name:"Kurum içi grup eğitimi",price:119000,unit:"grup · 2 gün, 15 kişiye kadar",features:["Agile/Scrum veya Jira, ya da ikisi birlikte","Şirketinizin gerçek projeleriyle uygulama","Eğitim sonrası 30 gün soru-cevap desteği","Ek katılımcı başına ₺5.900"],cta:"teklif",form:"Agile / Jira Danışmanlığı ve Eğitimi"}]},
+    {id:"danismanlik",name:"Agile dönüşüm & Jira",note:"Dönüşüm programları ölçülebilir hedeflerle başlar: teslim süresi, sprint hedefi tutturma oranı ve ekip memnuniyeti başta ve sonda ölçülür.",items:[
+      {name:"Agile koçluk günü",price:22500,unit:"gün",features:["Ekip veya yönetim koçluğu","Scrum olaylarına eşlik ve geri bildirim","Olgunluk değerlendirmesi","Online veya yerinde"],cta:"randevu"},
+      {name:"3 aylık dönüşüm programı",price:240000,unit:"program · 1–3 ekip",features:["Mevcut durum analizi ve yol haritası","Rol bazlı eğitimler ve haftalık koçluk","Jira kurulum ve metrik panoları","Program sonu olgunluk raporu"],cta:"randevu"},
+      {name:"Jira kurulum & otomasyon",price:45000,unit:"proje · başlangıç",features:["Workflow, ekran ve izin şemaları","Git / CI/CD ve otomasyon kuralları","Velocity ve SLA panoları","Ekip yöneticisi eğitimi dahil"],cta:"teklif",form:"Agile / Jira Danışmanlığı ve Eğitimi"}]},
+    {id:"web",name:"Web & e-ticaret",note:"Siteler size teslim edilir ve kaynak kodu sizindir. Bakım paketi isteğe bağlıdır.",items:[
+      {name:"Kurumsal web sitesi",price:39900,unit:"tek seferlik · 8 sayfaya kadar",features:["Özel tasarım, mobil uyumlu","Teknik SEO ve hız optimizasyonu","İletişim, WhatsApp ve randevu formu","Bakım: ₺1.490 / ay (isteğe bağlı)"],cta:"teklif",form:"Web Sitesi / E-Ticaret"},
+      {name:"E-ticaret sitesi",price:89900,unit:"tek seferlik · başlangıç",features:["Sanal POS, kargo ve fatura entegrasyonu","Ürün, stok ve kampanya yönetimi","Pazaryeri entegrasyonu (opsiyonel)","Bakım: ₺2.990 / ay (isteğe bağlı)"],cta:"teklif",form:"Web Sitesi / E-Ticaret"},
+      {name:"Özel yazılım & entegrasyon",price:2400,unit:"saat · veya proje bazlı",features:["Logo / Mikro / ERP entegrasyonu","Kuruma özel panel ve raporlar","API geliştirme","Sabit fiyatlı proje teklifi"],cta:"teklif",form:"Özel Yazılım / ERP Otomasyonu"}]},
+    {id:"sosyal",name:"Sosyal medya",note:"Sözleşmeler en az 3 aylıktır. Reklam bütçesi paket ücretine dahil değildir ve doğrudan platforma ödenir.",items:[
+      {name:"Başlangıç",price:12900,unit:"ay · 2 platform",features:["Ayda 12 gönderi + 8 hikâye","İçerik takvimi ve görsel dil","Aylık performans raporu","Instagram + Facebook veya LinkedIn"],cta:"teklif",form:"Sosyal Medya Danışmanlığı"},
+      {name:"Büyüme",price:24900,unit:"ay · 3 platform",features:["Ayda 20 gönderi + 4 kısa video","Meta / LinkedIn reklam yönetimi","Topluluk yönetimi (mesaj ve yorum)","Aylık strateji toplantısı"],cta:"teklif",form:"Sosyal Medya Danışmanlığı"},
+      {name:"Kurumsal",price:44900,unit:"ay · tüm kanallar",features:["Sektör liderliği (LinkedIn) içerikleri","Video çekim planı ve kurgu","Reklam + web dönüşüm takibi","Haftalık raporlama"],cta:"teklif",form:"Sosyal Medya Danışmanlığı"}]},
+    {id:"otel",name:"Otel & POS",note:"Otel paketleri 14 gün ücretsiz denenebilir. Donanım (tablet, yazıcı) ayrıca tekliflendirilir.",items:[
+      {name:"Adisyon & POS",price:1490,unit:"ay · tek işletme",features:["Masa, sipariş ve mutfak yazıcısı","Garson mobil uygulaması","Gün sonu ve ürün raporları","Restoran, kafe ve bar için"],cta:"trial",seg:"otel"},
+      {name:"Otel PMS + POS",price:4990,unit:"ay · 40 odaya kadar",features:["Ön büro, rezervasyon, kat hizmetleri","POS harcamaları oda folyosuna","Akıllı minibar ve stok takibi","Doluluk ve gelir raporları"],cta:"trial",seg:"otel"},
+      {name:"Otel Premium",price:9990,unit:"ay · 40+ oda / zincir",features:["Amadeus / kanal yöneticisi entegrasyonu","Çoklu tesis ve merkezi raporlama","Spa, etkinlik ve departman gelirleri","Atanmış destek uzmanı"],cta:"randevu"}]}
+  ],
   trainings: [
-    {id:"t1",title:"Jira Nasıl Kullanılır? (Uygulamalı Atölye)",desc:"Proje kurulumu, Kanban/Scrum panoları, otomasyon kuralları ve raporlama.",date:"2027-01-16",time:"10:00",hours:6,dur:"1 gün · 6 saat",format:"Online",seats:20},
-    {id:"t2",title:"Kurumsal Agile & Scrum Dönüşümü",desc:"Takım rolleri, sprint planlama, retrospektif ve ölçeklenebilir çevik yönetim.",date:"2027-01-28",time:"09:30",hours:7,dur:"2 gün · 14 saat",format:"Kurum içi yüz yüze",seats:16},
-    {id:"t3",title:"Yazılım Ekipleri İçin İş Akışı Otomasyonu",desc:"Jira, Git ve CI/CD ile manuel takip yükünü azaltan otomasyon kurguları.",date:"2027-02-11",time:"14:00",hours:4,dur:"4 saat",format:"Online",seats:25},
-    {id:"t4",title:"Şirketler İçin Dijitalleşme ve Otomasyon",desc:"Tekrarlayan iş süreçlerinin yazılımla hızlandırılması; ihtiyaç analizi ve yol haritası.",date:"2027-02-25",time:"10:00",hours:5,dur:"5 saat",format:"Kurum içi yüz yüze",seats:18}
+    {id:"t1",price:6900,title:"Jira Nasıl Kullanılır? (Uygulamalı Atölye)",desc:"Proje kurulumu, Kanban/Scrum panoları, otomasyon kuralları ve raporlama.",date:"2027-01-16",time:"10:00",hours:6,dur:"1 gün · 6 saat",format:"Online",seats:20},
+    {id:"t2",price:14900,title:"Kurumsal Agile & Scrum Dönüşümü",desc:"Takım rolleri, sprint planlama, retrospektif ve ölçeklenebilir çevik yönetim.",date:"2027-01-28",time:"09:30",hours:7,dur:"2 gün · 14 saat",format:"Kurum içi yüz yüze",seats:16},
+    {id:"t3",price:4900,title:"Yazılım Ekipleri İçin İş Akışı Otomasyonu",desc:"Jira, Git ve CI/CD ile manuel takip yükünü azaltan otomasyon kurguları.",date:"2027-02-11",time:"14:00",hours:4,dur:"4 saat",format:"Online",seats:25},
+    {id:"t4",price:5900,title:"Şirketler İçin Dijitalleşme ve Otomasyon",desc:"Tekrarlayan iş süreçlerinin yazılımla hızlandırılması; ihtiyaç analizi ve yol haritası.",date:"2027-02-25",time:"10:00",hours:5,dur:"5 saat",format:"Kurum içi yüz yüze",seats:18}
   ],
   milestones: [
     {y:"2008",s:"Kuruluş & özel yazılım",t:"Ülgen Yazılım, Onur Dikmen liderliğinde kuruldu",d:"İşletmelerin manuel yürüyen süreçlerini yazılımla ölçeklenebilir kılma vizyonuyla yola çıktık. İlk yıllarda kurumsal veri yönetimi, özel iş yazılımları ve süreç analizi projeleriyle sağlam bir mühendislik temeli attık.",h:["Kurumsal yazılım mimarisi ve özel ERP modülleri","KOBİ ve büyük işletmeler için süreç dijitalleştirme","Veri odaklı karar destek sistemlerinin ilk sürümleri"]},
@@ -569,10 +616,42 @@ function renderSaas(){const S=SITE_DATA.saas.segments.find(x=>x.id===seg);
   $("#segs").innerHTML=SITE_DATA.saas.segments.map(x=>`<button role="tab" aria-pressed="${x.id===seg}" data-seg="${x.id}">${esc(x.name)}</button>`).join("");
   $("#segd").innerHTML=`<div style="display:grid;gap:8px;max-width:76ch"><p><b style="color:var(--ink)">${esc(S.name)}:</b> ${esc(S.desc)}</p>${S.example?`<p class="ex"><b>Örnek proje:</b> ${esc(S.example)}</p>`:""}</div>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">${esc(S.name)} demosunu aç ↗</a>`:""}`;
   $("#plans").innerHTML=S.plans.map(pl=>{const mo=bill==="m"?pl.monthly:Math.round(pl.monthly*10/12);const total=pl.monthly*10;
-    return `<article class="card plan${pl.top?" top":""}">${pl.top?`<span class="badge">Premium üyelik</span>`:""}<h3>${esc(pl.name)}</h3><p class="note" style="font-size:15px">${esc(pl.who)}</p><div class="price"><b>${money(mo)}</b><span>/ ay</span></div><div class="sub">${bill==="y"?`Yıllık ${money(total)} olarak faturalanır`:`Yıllık ödemede ${money(Math.round(pl.monthly*10/12))} / ay`}</div><ul>${pl.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="acts"><button class="btn ${pl.top?"pri":""}" type="button" data-randevu="${esc(S.id)}" data-plan="${esc(pl.name)}">Randevu oluştur</button>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">Demoyu incele</a>`:""}</div></article>`}).join("")}
+    return `<article class="card plan${pl.top?" top":""}">${pl.top?`<span class="badge">Premium üyelik</span>`:""}<h3>${esc(pl.name)}</h3><p class="note" style="font-size:15px">${esc(pl.who)}</p><div class="price"><b>${money(mo)}</b><span>/ ay</span></div><div class="sub">${bill==="y"?`Yıllık ${money(total)} olarak faturalanır`:`Yıllık ödemede ${money(Math.round(pl.monthly*10/12))} / ay`}</div><ul>${pl.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="acts"><button class="btn pri" type="button" data-trial="${esc(S.id)}" data-plan="${esc(pl.name)}">14 gün ücretsiz dene</button><button class="btn" type="button" data-randevu="${esc(S.id)}" data-plan="${esc(pl.name)}">Tanıtım randevusu</button>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">Demoyu incele</a>`:""}</div></article>`}).join("")}
 $("#segs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;seg=b.dataset.seg;renderSaas()});
 $("#bill").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;bill=b.dataset.b;$("#bill").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderSaas()});
 renderSaas();
+
+/* hizmet & eğitim fiyatları */
+let svc=SITE_DATA.services[0].id;
+function renderSvc(){const C=SITE_DATA.services.find(x=>x.id===svc);
+  $("#svtabs").innerHTML=SITE_DATA.services.map(x=>`<button role="tab" aria-pressed="${x.id===svc}" data-svc="${x.id}">${esc(x.name)}</button>`).join("");
+  $("#svgrid").innerHTML=C.items.map(it=>{let cta;
+    if(it.cta==="egitim")cta=`<a class="btn pri" href="#egitim">Takvimden kayıt ol</a>`;
+    else if(it.cta==="randevu")cta=`<button class="btn pri" type="button" data-randevu="" data-plan="${esc(it.name)}">Görüşme randevusu</button>`;
+    else if(it.cta==="trial")cta=`<button class="btn pri" type="button" data-trial="${esc(it.seg)}" data-plan="${esc(it.name)}">14 gün ücretsiz dene</button>`;
+    else cta=`<a class="btn pri" href="#iletisim" data-demo="${esc(it.form||"")}">Teklif al</a>`;
+    return `<article class="card sv"><h3>${esc(it.name)}</h3><div class="pr"><b>₺${it.price.toLocaleString("tr-TR")}</b><span>/ ${esc(it.unit)}</span></div><ul>${it.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="acts">${cta}</div></article>`}).join("");
+  $("#svnote").textContent=C.note}
+$("#svtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;svc=b.dataset.svc;renderSvc()});
+renderSvc();
+
+/* 14 günlük ücretsiz deneme */
+function openTrial(segId,plan){const S=SITE_DATA.saas.segments.find(x=>x.id===segId);const prod=S?"YAPIOS – "+S.name:(segId==="otel"?"Ülgen Otel & POS":"YAPIOS");
+  openModal(`<span class="tag">14 gün ücretsiz · kredi kartı gerekmez</span><h3 id="mTitle" style="font-size:24px;margin:12px 0 6px">${esc(prod)} deneme hesabı</h3><p class="note" style="font-size:15px;margin-bottom:18px">${esc(plan||"")} paketi 14 gün boyunca tüm özellikleriyle açılır. Hesabınızı 1 iş günü içinde kurup bilgilerini iletiyoruz.</p>
+  <form id="trF" style="display:grid;gap:16px" novalidate>
+   <div class="two"><label class="f">Ad soyad <em>*</em><input id="trN" autocomplete="name"></label><label class="f">Firma <em>*</em><input id="trC" autocomplete="organization"></label></div>
+   <div class="two"><label class="f">Telefon <em>*</em><input id="trP" type="tel" autocomplete="tel"></label><label class="f">E-posta <em>*</em><input id="trE" type="email" autocomplete="email"></label></div>
+   <label class="f">Ekip büyüklüğü<select id="trS"><option>1–5 kişi</option><option>6–15 kişi</option><option>16–50 kişi</option><option>50+ kişi</option></select></label>
+   <p id="trErr" class="note" hidden style="color:#b42318"></p>
+   <button class="btn pri" type="submit">Deneme hesabımı oluştur</button></form><div id="trOk"></div>`);
+  $("#trF").addEventListener("submit",se=>{se.preventDefault();const r={prod,plan:plan||"",name:$("#trN").value.trim(),co:$("#trC").value.trim(),tel:$("#trP").value.trim(),mail:$("#trE").value.trim(),size:$("#trS").value,at:new Date().toLocaleString("tr-TR")};
+    const miss=[];if(!r.name)miss.push("ad soyad");if(!r.co)miss.push("firma");if(r.tel.replace(/\D/g,"").length<10)miss.push("telefon");if(!/^\S+@\S+\.\S+$/.test(r.mail))miss.push("geçerli e-posta");
+    if(miss.length){$("#trErr").textContent="Lütfen doldurun: "+miss.join(", ")+".";$("#trErr").hidden=false;return}
+    const l=store.get("ulgen_trial",[]);l.push(r);store.set("ulgen_trial",l);
+    const msg=`Merhaba Onur Bey, 14 günlük ücretsiz deneme hesabı talep ediyorum.\nÜrün: ${r.prod}${r.plan?"\nPaket: "+r.plan:""}\nFirma: ${r.co}\nAd: ${r.name}\nTelefon: ${r.tel}\nE-posta: ${r.mail}\nEkip: ${r.size}`;
+    $("#trF").remove();$("#trOk").innerHTML=`<div class="ok"><b>Deneme talebiniz hazır, ${esc(r.name)}.</b><span class="note" style="font-size:14px">WhatsApp'tan iletin; hesabınız kurulunca giriş bilgileri ${esc(r.mail)} adresine gönderilecek.</span><div class="acts"><a class="btn pri" href="${wa(msg)}" target="_blank" rel="noopener">WhatsApp ile gönder</a><button class="btn" type="button" data-randevu="${esc(segId||"")}" data-plan="${esc(plan||"")}">Kurulum görüşmesi planla</button></div></div>`});
+  setTimeout(()=>$("#trN").focus(),50)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-trial]");if(b){e.stopPropagation();openTrial(b.dataset.trial,b.dataset.plan)}},true);
 
 /* randevu (tanıtım / demo görüşmesi) */
 const GUN=["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
@@ -613,7 +692,7 @@ const gcal=t=>"https://calendar.google.com/calendar/render?action=TEMPLATE&text=
 const ics=t=>["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ulgen Yazilim//TR","BEGIN:VEVENT","UID:"+t.id+"@ulgenyasilim.com.tr","DTSTAMP:"+utc(t),"DTSTART:"+utc(t),"DTEND:"+utc(t,t.hours),"SUMMARY:"+t.title+" - Ülgen Yazılım","DESCRIPTION:"+t.desc+" Format: "+t.format,"LOCATION:"+t.format,"END:VEVENT","END:VCALENDAR"].join("\r\n");
 function renderCal(){const regs=store.get("ulgen_regs",[]);
   $("#cal").innerHTML=SITE_DATA.trainings.map(t=>{const [y,m,d]=t.date.split("-");const left=t.seats-regs.filter(r=>r.id===t.id).length;const mine=regs.some(r=>r.id===t.id);
-    return `<article class="card ev"><div class="date"><b>${+d}</b><span>${AY[+m-1]} ${y}</span></div><div><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p><div class="meta"><span>${esc(t.time)}</span><span>${esc(t.dur)}</span><span class="${t.format==="Online"?"on":"ff"}">${esc(t.format)}</span></div></div><div class="acts"><button class="btn ${mine?"":"pri"}" data-reg="${t.id}">${mine?"Kaydınız alındı ✓":"Eğitime kayıt ol"}</button><span class="seats">Kontenjan: ${t.seats} kişi</span></div></article>`}).join("")}
+    return `<article class="card ev"><div class="date"><b>${+d}</b><span>${AY[+m-1]} ${y}</span></div><div><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p><div class="meta"><span>${esc(t.time)}</span><span>${esc(t.dur)}</span><span style="font-weight:700;color:var(--em2)">₺${t.price.toLocaleString("tr-TR")} / kişi</span><span class="${t.format==="Online"?"on":"ff"}">${esc(t.format)}</span></div></div><div class="acts"><button class="btn ${mine?"":"pri"}" data-reg="${t.id}">${mine?"Kaydınız alındı ✓":"Eğitime kayıt ol"}</button><span class="seats">Kontenjan: ${t.seats} kişi</span></div></article>`}).join("")}
 $("#cal").addEventListener("click",e=>{const b=e.target.closest("[data-reg]");if(!b)return;const t=SITE_DATA.trainings.find(x=>x.id===b.dataset.reg);
   openModal(`<span class="tag">${esc(t.format)} · ${esc(t.dur)}</span><h3 id="mTitle" style="font-size:24px;margin:12px 0 6px">${esc(t.title)}</h3><p class="note" style="font-size:15px;margin-bottom:18px">${esc(t.date.split("-").reverse().join("."))} · ${esc(t.time)}</p><form id="regF" style="display:grid;gap:14px" novalidate><label class="f">Ad soyad <em>*</em><input id="rN" required autocomplete="name"></label><label class="f">E-posta <em>*</em><input id="rE" type="email" required autocomplete="email"></label><label class="f">Kurum<input id="rC" autocomplete="organization"></label><p id="rErr" class="note" hidden style="color:#b42318"></p><button class="btn pri" type="submit">Kaydı tamamla</button></form><div id="regOk"></div>`);
   $("#regF").addEventListener("submit",ev=>{ev.preventDefault();const n=$("#rN").value.trim(),m=$("#rE").value.trim(),c=$("#rC").value.trim();
