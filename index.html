@@ -65,7 +65,7 @@ p{margin:0}a{color:inherit}
 <header class="nav"><div class="wrap">
   <a class="brand" href="#top" aria-label="Ülgen Yazılım ana sayfa"><span class="logo"><svg viewBox="10 20 200 104" width="46" height="34"><use href="#ram"/></svg></span><span><b>ULGEN <span>YAZILIM</span></b><small>2008'den beri • Ordu</small></span></a>
   <nav class="menu" id="menu">
-    <a href="#hakkimizda">Hakkımızda</a><a href="#tarihce">Tarihçe</a><a href="#cozumler">Çözümler</a><a href="#simulator">Simülasyon</a><a href="#egitim">Eğitimler</a><a href="#referanslar">Referanslar</a><a href="#iletisim">İletişim</a>
+    <a href="#hakkimizda">Hakkımızda</a><a href="#tarihce">Tarihçe</a><a href="#cozumler">Çözümler</a><a href="#fiyatlar">Fiyatlar</a><a href="#egitim">Eğitimler</a><a href="#referanslar">Referanslar</a><a href="#iletisim">İletişim</a>
   </nav>
   <div style="display:flex;gap:10px"><a class="btn pri cta" href="#iletisim" data-demo="">Demo talep et</a><button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">☰</button></div>
 </div></header>
@@ -239,46 +239,49 @@ p{margin:0}a{color:inherit}
   <p class="note" style="margin-top:16px">Demo adresleri kodun başındaki SITE_DATA nesnesinden yönetilir; adresi henüz yayında olmayan demolar için “Özel demo talep et” kullanın.</p>
 </div></section>
 
-<!-- SİMÜLATÖR -->
+<!-- SAAS PAKETLERİ & RANDEVU -->
 <style>
-.simb{background:linear-gradient(180deg,var(--bg2),var(--bg));border-block:1px solid var(--line)}
-.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;padding:clamp(20px,3vw,36px);margin-top:32px}
-.fld+.fld{margin-top:24px}
-.fld .lab{display:flex;justify-content:space-between;gap:10px;margin-bottom:10px;font-weight:600;font-size:15px}.fld .lab output{color:var(--em2);font:800 17px "Plus Jakarta Sans",sans-serif;white-space:nowrap}
-input[type=range]{width:100%;height:28px;accent-color:var(--em);cursor:pointer}
-.qual{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.qual button{min-height:52px;padding:6px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink2);font:600 14px Inter,sans-serif;cursor:pointer}
-.qual button[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
-.res{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
-.res .tot{font:800 clamp(30px,4.4vw,46px) "Plus Jakarta Sans",sans-serif;line-height:1.05;margin:4px 0 2px;white-space:nowrap}
-.res .unit{color:var(--em2);font-weight:700}
-.items{display:grid;gap:14px;margin:22px 0;padding-top:20px;border-top:1px solid var(--line)}
-.items .lab{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:6px}.items .lab span{color:var(--ink2)}.items .lab b{white-space:nowrap}
-.items .bar i.c1{background:var(--em)}.items .bar i.c2{background:#2dd4bf}.items .bar i.c3{background:var(--sage2)}.items .bar i.c4{background:#c9b77f}
-.resf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
-@media(max-width:900px){.sim{grid-template-columns:minmax(0,1fr)}}
+.simb{background:var(--bg2);border-block:1px solid var(--line)}
+.pctl{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin:30px 0 8px}
+.bill{display:inline-flex;padding:5px;border-radius:13px;background:#fff;border:1px solid var(--line);gap:4px}
+.bill button{min-height:42px;padding:0 16px;border:0;border-radius:9px;background:transparent;color:var(--ink2);font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.bill button[aria-pressed=true]{background:var(--em);color:#fff}
+.bill small{font-weight:700;color:var(--em2);margin-left:4px}.bill button[aria-pressed=true] small{color:#d6f5e8}
+.segd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin:18px 0 22px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.segd p{color:var(--ink2);max-width:70ch}
+.plans{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.plan{padding:26px;display:flex;flex-direction:column;gap:14px;position:relative}
+.plan.top{border:2px solid var(--em);box-shadow:0 24px 48px -26px rgba(10,138,95,.45)}
+.plan .badge{position:absolute;top:-13px;left:24px;background:var(--em);color:#fff;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.price b{font:800 clamp(32px,3.6vw,42px) "Plus Jakarta Sans",sans-serif;white-space:nowrap}.price span{color:var(--mute);font-size:15px}
+.plan .sub{font-size:14px;color:var(--mute);min-height:22px}
+.plan ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:9px;font-size:15px;color:var(--ink2)}
+.plan li{padding-left:26px;position:relative}.plan li::before{content:"";position:absolute;left:3px;top:.35em;width:13px;height:7px;border-left:2.5px solid var(--em);border-bottom:2.5px solid var(--em);transform:rotate(-45deg)}
+.plan .acts{display:grid;gap:8px;margin-top:auto;padding-top:8px}
+.ent{margin-top:22px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:linear-gradient(120deg,var(--sage),#2f6a57);color:#fff;border:0}
+.ent p{color:#dcefe7;margin-top:6px}.ent .acts{display:flex;flex-wrap:wrap;gap:10px}
+.ent .btn{background:#fff;color:var(--sage);border-color:#fff}.ent .btn.gh{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slots button{min-height:44px;padding:0 13px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.slots button[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#fff}
+.slots button small{display:block;font-weight:500;font-size:12px;opacity:.8;line-height:1}
+.days button{min-height:56px;line-height:1.2}
+@media(max-width:1000px){.plans{grid-template-columns:minmax(0,1fr)}.plan.top{order:-1}}
+@media(max-width:640px){.ent{grid-template-columns:minmax(0,1fr)}.bill{width:100%}.bill button{flex:1;padding:0 8px}}
 </style>
-<section class="band simb" id="simulator"><div class="wrap">
-  <span class="kick">Ülgen simülasyon motoru · ön izleme</span>
-  <h2>İnteraktif inşaat maliyet simülasyonu</h2>
-  <p class="lead">Toplam inşaat alanı, kat sayısı ve kalite sınıfını seçin; kaba yapı, ince işler, MEP ve genel gider dağılımı anında hesaplansın.</p>
-  <div class="card sim">
-    <div>
-      <div class="fld"><div class="lab"><label for="area">Toplam inşaat alanı</label><output id="areaV">2.500 m²</output></div><input type="range" id="area" min="500" max="25000" step="250" value="2500"><div class="note" style="display:flex;justify-content:space-between"><span>500 m²</span><span>25.000 m²</span></div></div>
-      <div class="fld"><div class="lab"><label for="floors">Kat sayısı</label><output id="floorsV">6 kat</output></div><input type="range" id="floors" min="1" max="24" step="1" value="6"><div class="note" style="display:flex;justify-content:space-between"><span>1 kat</span><span>24 kat</span></div></div>
-      <div class="fld"><div class="lab"><span>Yapı ve malzeme kalite sınıfı</span></div>
-        <div class="qual" id="qual"><button data-q="eko" aria-pressed="false">Standart / ticari</button><button data-q="pre" aria-pressed="true">A+ konut / ofis</button><button data-q="lux" aria-pressed="false">5 yıldızlı otel / lüks</button></div>
-      </div>
-      <p class="note" style="margin-top:22px">Birim fiyatlar gösterim amaçlı örnek değerlerdir (m² başına ₺18.500 / ₺24.750 / ₺34.200). Gerçek teklif için proje verinizle tam sürüm demo yapılır.</p>
-    </div>
-    <div class="res" aria-live="polite">
-      <span class="note">Tahmini toplam proje bütçesi</span>
-      <div class="tot" id="tot">₺0</div>
-      <span class="unit" id="unit"></span>
-      <div class="items" id="items"></div>
-      <div class="resf"><span>Öngörülen tamamlanma: <b id="dur"></b></span><a class="btn pri" href="#iletisim" data-demo="YAPIOS / BuilderOS İnşaat Yazılımı">Tam sürüm demo talep et</a></div>
-    </div>
+<section class="band simb" id="fiyatlar"><div class="wrap">
+  <span class="kick">YAPIOS SaaS üyelikleri</span>
+  <h2>İnşaat ve emlak sektörü için aylık ve yıllık paketler</h2>
+  <p class="lead">Taşeron, müteahhit, inşaat firması veya emlak sitesi; işinize uygun paketi seçin, demoyu inceleyin ve birebir tanıtım için randevu oluşturun.</p>
+  <div class="pctl">
+    <div class="filters" id="segs" role="tablist" aria-label="Segment"></div>
+    <div class="bill" id="bill" aria-label="Faturalama dönemi"><button data-b="m" aria-pressed="true">Aylık</button><button data-b="y" aria-pressed="false">Yıllık <small>2 ay hediye</small></button></div>
   </div>
+  <div class="segd" id="segd"></div>
+  <div class="grid plans" id="plans"></div>
+  <p class="note" style="margin-top:14px">Fiyatlar örnektir ve KDV hariç gösterilir; SITE_DATA.saas listesinden güncellenir. Yıllık ödemede 12 ay, 10 ay ücretine kullanılır.</p>
+  <div class="card ent"><div><h3 style="color:#fff">Kurumsal kurulum, tanıtım ve özel fiyat</h3><p>Çok şirketli yapılar, özel entegrasyon (Logo, Mikro, ERP) ve yerinde kurulum için bizimle iletişime geçin; ihtiyacınıza göre paket hazırlayalım.</p></div><div class="acts"><button class="btn" type="button" data-randevu="">Tanıtım randevusu al</button><a class="btn gh" href="#iletisim" data-demo="YAPIOS SaaS Üyeliği">İletişime geçin</a></div></div>
 </div></section>
 
 <!-- EĞİTİM TAKVİMİ -->
@@ -341,7 +344,8 @@ input[type=range]{width:100%;height:28px;accent-color:var(--em);cursor:pointer}
 .toast{font-size:13px;font-weight:700;color:#0d1a14;background:#c7f2df;border-radius:9px;padding:6px 10px}
 form.card{padding:clamp(20px,3vw,32px);display:grid;gap:18px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-label.f{display:grid;gap:7px;font-size:14px;font-weight:600;color:var(--ink2)}
+label.f,div.f{display:block;font-size:14px;font-weight:600;color:var(--ink2)}
+label.f>input,label.f>select,label.f>textarea{display:block;margin-top:7px}
 label.f em{color:var(--em2);font-style:normal}
 input:not([type=range]),select,textarea{width:100%;min-height:48px;padding:11px 14px;border-radius:12px;border:1px solid #d6dfdb;background:#fff;color:var(--ink);font:16px Inter,sans-serif}
 input::placeholder,textarea::placeholder{color:#8a9893}
@@ -416,7 +420,7 @@ footer .brand b span{color:#7fe0b8}
   <div class="fg">
     <div><a class="brand" href="#top"><span class="logo"><svg viewBox="10 20 200 104" width="46" height="34"><use href="#ram"/></svg></span><span><b style="color:#fff">ULGEN <span>YAZILIM</span></b></span></a><p style="margin-top:14px">2008'de Onur Dikmen tarafından kurulan Ülgen Yazılım; inşaat ve turizm teknolojileri, Agile/Jira dönüşümü, otomasyon ve dijital ticaret çözümleriyle kurumlara değer katar.</p></div>
     <div><h4>Kurumsal</h4><ul><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#tarihce">Tarihçe</a></li><li><a href="#referanslar">Referanslar</a></li><li><a href="#kurucu">Kurucu: Onur Dikmen</a></li></ul></div>
-    <div><h4>Çözümler</h4><ul><li><a href="#cozumler">İnşaat yazılımları</a></li><li><a href="#cozumler">Otel & POS sistemleri</a></li><li><a href="#egitim">Agile, Scrum & Jira eğitimleri</a></li><li><a href="#cozumler">Web, e-ticaret & sosyal medya</a></li></ul></div>
+    <div><h4>Çözümler</h4><ul><li><a href="#fiyatlar">YAPIOS SaaS paketleri</a></li><li><a href="#cozumler">İnşaat yazılımları</a></li><li><a href="#cozumler">Otel & POS sistemleri</a></li><li><a href="#egitim">Agile, Scrum & Jira eğitimleri</a></li><li><a href="#cozumler">Web, e-ticaret & sosyal medya</a></li></ul></div>
     <div><h4>İletişim</h4><ul><li>Selimiye Erkoçak Sok. No 39 Daire 1, Ordu</li><li><a href="tel:+905537314404">+90 553 731 44 04</a></li><li style="overflow-wrap:anywhere">onur@ulgenyasilim.com.tr</li></ul></div>
   </div>
   <div class="fb"><span>© 2008–2026 Ülgen Yazılım. Tüm hakları saklıdır.</span><span>Kurucu: Onur Dikmen · Ordu</span></div>
@@ -456,7 +460,28 @@ const SITE_DATA = {
     {id:"sosyal",cat:"sosyal",title:"Sosyal Medya & Dijital Marka",form:"Sosyal Medya Danışmanlığı",icon:"mega",desc:"Kurumsal sosyal medya yönetimi, içerik kurgusu, hedef kitle analizi ve performans odaklı büyüme danışmanlığı.",tech:["LinkedIn","Instagram","YouTube"],demoUrl:"",
       features:["Kurumsal içerik takvimi ve görsel dil","B2B müşteri kazanımı odaklı iletişim kurgusu","Kampanya ve etkileşim analizi, aylık raporlama","Web ve e-ticaretle bütünleşik pazarlama hunisi"],scenario:"Kurumsal güvenilirliği dijitalde görünür kılar, düzenli nitelikli talep toplar."}
   ],
-  formOptions: ["YAPIOS / BuilderOS İnşaat Yazılımı","Otel & Adisyon POS Sistemi","Web Sitesi / E-Ticaret","Özel Yazılım / ERP Otomasyonu","Agile / Jira Danışmanlığı ve Eğitimi","Sosyal Medya Danışmanlığı"],
+  formOptions: ["YAPIOS SaaS Üyeliği","YAPIOS / BuilderOS İnşaat Yazılımı","Emlak Sitesi / Portal","Otel & Adisyon POS Sistemi","Web Sitesi / E-Ticaret","Özel Yazılım / ERP Otomasyonu","Agile / Jira Danışmanlığı ve Eğitimi","Sosyal Medya Danışmanlığı"],
+  saas: {
+    slots: ["10:00","11:00","13:30","14:30","15:30","16:30"],
+    segments: [
+      {id:"taseron",name:"Taşeron",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/taseron",desc:"Hakediş, puantaj, iş programı ve malzeme takibini sahadan telefonla yönetin.",
+        plans:[{name:"Başlangıç",who:"Tek ekip, küçük işler",monthly:1490,features:["1 aktif şantiye","3 kullanıcı","Hakediş ve puantaj","Mobil saha uygulaması"]},
+               {name:"Profesyonel",who:"Birden fazla iş yürüten ekipler",monthly:2990,features:["5 aktif şantiye","10 kullanıcı","İş programı ve ilerleme %","Malzeme ve fire takibi","Excel / PDF raporlar"]},
+               {name:"Premium",who:"Büyüyen taşeron firmalar",monthly:5490,top:true,features:["Sınırsız şantiye","25 kullanıcı","Müteahhit ile ortak hakediş onayı","Logo / Mikro entegrasyonu","Öncelikli destek ve eğitim"]}]},
+      {id:"muteahhit",name:"Müteahhit",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios/muteahhit",desc:"Proje maliyet simülasyonu, taşeron sözleşmeleri, nakit akışı ve daire satış takibi tek panelde.",
+        plans:[{name:"Başlangıç",who:"Tek projeli müteahhitler",monthly:2490,features:["1 proje","5 kullanıcı","Maliyet ve bütçe takibi","Taşeron hakediş onayı"]},
+               {name:"Profesyonel",who:"Eş zamanlı birkaç proje",monthly:4990,features:["3 proje","15 kullanıcı","2D maliyet simülasyonu","Nakit akışı ve sapma uyarıları","Daire / bağımsız bölüm satış takibi"]},
+               {name:"Premium",who:"Kurumsallaşan müteahhitler",monthly:8990,top:true,features:["Sınırsız proje","40 kullanıcı","3D bina ve maliyet simülasyonu","Yönetici panoları ve raporlama","Öncelikli destek ve yerinde eğitim"]}]},
+      {id:"firma",name:"İnşaat firması",demoUrl:"https://demo.ulgenyasilim.com.tr/yapios",desc:"Çok projeli inşaat şirketleri için ERP entegrasyonlu, 3D simülasyonlu kurumsal yönetim platformu.",
+        plans:[{name:"Kurumsal Başlangıç",who:"Orta ölçekli firmalar",monthly:4990,features:["5 proje","25 kullanıcı","Satın alma ve stok","Taşeron ve hakediş yönetimi"]},
+               {name:"Kurumsal Pro",who:"Çok şantiyeli firmalar",monthly:9990,features:["15 proje","75 kullanıcı","3D/2D maliyet simülasyonu","Rol ve onay akışları","API erişimi"]},
+               {name:"Premium Kurumsal",who:"Grup şirketleri",monthly:17990,top:true,features:["Sınırsız proje ve kullanıcı","Logo / Mikro / ERP entegrasyonu","Özel geliştirme saatleri","Atanmış danışman, SLA destek","Agile & Jira ekip eğitimi"]}]},
+      {id:"emlak",name:"Emlak sitesi",demoUrl:"https://demo.ulgenyasilim.com.tr/emlak",desc:"Emlak ofisleri ve inşaat projeleri için ilan sitesi, proje tanıtım sayfaları ve müşteri takibi (CRM).",
+        plans:[{name:"Vitrin",who:"Tek ofis",monthly:990,features:["Kendi alan adınızda site","50 ilan","WhatsApp ve form talepleri","Mobil uyumlu tasarım"]},
+               {name:"Ofis Pro",who:"Büyüyen emlak ofisleri",monthly:1990,features:["500 ilan","5 danışman hesabı","Müşteri ve randevu takibi (CRM)","SEO ve Google haritası"]},
+               {name:"Premium Portal",who:"Proje satışı yapan firmalar",monthly:3990,top:true,features:["Sınırsız ilan","Proje tanıtım sayfaları ve 3D tur","Daire satış durumu tablosu","Sosyal medya entegrasyonu","Öncelikli destek"]}]}
+    ]
+  },
   trainings: [
     {id:"t1",title:"Jira Nasıl Kullanılır? (Uygulamalı Atölye)",desc:"Proje kurulumu, Kanban/Scrum panoları, otomasyon kuralları ve raporlama.",date:"2027-01-16",time:"10:00",hours:6,dur:"1 gün · 6 saat",format:"Online",seats:20},
     {id:"t2",title:"Kurumsal Agile & Scrum Dönüşümü",desc:"Takım rolleri, sprint planlama, retrospektif ve ölçeklenebilir çevik yönetim.",date:"2027-01-28",time:"09:30",hours:7,dur:"2 gün · 14 saat",format:"Kurum içi yüz yüze",seats:16},
@@ -479,7 +504,6 @@ const SITE_DATA = {
     {n:"DEMİRÖREN",logo:"logos/demiroren.svg",k:"Kurumsal iş birliği",d:"Kurumsal süreçlerin dijitalleştirilmesi ve çevik çalışma pratiklerine yönelik danışmanlık iş birliği.",tags:["Dijital dönüşüm","Agile danışmanlık"]}
   ]
 };
-const RATES={eko:18500,pre:24750,lux:34200};
 const ICONS={build:'<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 10h.01M15 10h.01"/>',hotel:'<path d="M3 21V5h12v16M15 9h6v12M7 9h4M7 13h4M7 17h4M3 21h18"/>',cart:'<path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',loop:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',flow:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h5a3 3 0 0 1 3 3v6"/>',mega:'<path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1ZM17 8a5 5 0 0 1 0 8"/>'};
 
 const $=s=>document.querySelector(s);
@@ -533,18 +557,49 @@ document.addEventListener("click",e=>{
   const a=e.target.closest("[data-demo]");if(a){if(!modal.hidden)closeModal();const v=a.dataset.demo;if(v){$("#fSol").value=v;if(!$("#fNote").value)$("#fNote").value=`Merhaba Onur Bey, "${v}" için demo ve teklif talep ediyoruz.`}setTimeout(()=>$("#fName").focus({preventScroll:true}),450)}
 });
 
-/* simülatör */
-let q="pre";
-function sim(){const a=+$("#area").value,f=+$("#floors").value;
-  $("#areaV").textContent=a.toLocaleString("tr-TR")+" m²";$("#floorsV").textContent=f+" kat";
-  const hf=1+Math.max(0,f-6)*0.012+(f<=2?0.03:0);const unit=RATES[q]*hf;const tot=unit*a;
-  $("#tot").textContent=tl(tot);$("#unit").textContent=tl(unit)+" / m²";
-  const parts=[["Kaba yapı (hafriyat, beton, demir, kalıp)",.38,"c1"],["İnce yapı ve cephe sistemleri",.34,"c2"],["Mekanik, elektrik ve otomasyon (MEP)",.20,"c3"],["Şantiye genel gider ve risk rezervi",.08,"c4"]];
-  $("#items").innerHTML=parts.map(([l,p,c])=>`<div><div class="lab"><span>${l} · %${p*100}</span><b>${tl(tot*p)}</b></div><div class="bar"><i class="${c}" style="width:${p*100/0.38}%"></i></div></div>`).join("");
-  $("#dur").textContent=Math.ceil(6+a/2000+f*0.5)+" ay"}
-$("#area").addEventListener("input",sim);$("#floors").addEventListener("input",sim);
-$("#qual").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;q=b.dataset.q;$("#qual").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));sim()});
-sim();
+/* SaaS paketleri */
+let seg=SITE_DATA.saas.segments[0].id,bill="m";
+const money=n=>"₺"+n.toLocaleString("tr-TR");
+function renderSaas(){const S=SITE_DATA.saas.segments.find(x=>x.id===seg);
+  $("#segs").innerHTML=SITE_DATA.saas.segments.map(x=>`<button role="tab" aria-pressed="${x.id===seg}" data-seg="${x.id}">${esc(x.name)}</button>`).join("");
+  $("#segd").innerHTML=`<p><b style="color:var(--ink)">${esc(S.name)}:</b> ${esc(S.desc)}</p>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">${esc(S.name)} demosunu aç ↗</a>`:""}`;
+  $("#plans").innerHTML=S.plans.map(pl=>{const mo=bill==="m"?pl.monthly:Math.round(pl.monthly*10/12);const total=pl.monthly*10;
+    return `<article class="card plan${pl.top?" top":""}">${pl.top?`<span class="badge">Premium üyelik</span>`:""}<h3>${esc(pl.name)}</h3><p class="note" style="font-size:15px">${esc(pl.who)}</p><div class="price"><b>${money(mo)}</b><span>/ ay</span></div><div class="sub">${bill==="y"?`Yıllık ${money(total)} olarak faturalanır`:`Yıllık ödemede ${money(Math.round(pl.monthly*10/12))} / ay`}</div><ul>${pl.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul><div class="acts"><button class="btn ${pl.top?"pri":""}" type="button" data-randevu="${esc(S.id)}" data-plan="${esc(pl.name)}">Randevu oluştur</button>${S.demoUrl?`<a class="btn" href="${esc(S.demoUrl)}" target="_blank" rel="noopener">Demoyu incele</a>`:""}</div></article>`}).join("")}
+$("#segs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;seg=b.dataset.seg;renderSaas()});
+$("#bill").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;bill=b.dataset.b;$("#bill").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderSaas()});
+renderSaas();
+
+/* randevu (tanıtım / demo görüşmesi) */
+const GUN=["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
+function workDays(n){const out=[];const d=new Date();d.setHours(12,0,0,0);while(out.length<n){d.setDate(d.getDate()+1);if(d.getDay()%6)out.push(new Date(d))}return out}
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+function openRandevu(segId,plan){const S=SITE_DATA.saas.segments.find(x=>x.id===segId);const days=workDays(10);let day=null,slot=null;
+  const opts=[...SITE_DATA.saas.segments.map(x=>"YAPIOS – "+x.name),...SITE_DATA.formOptions];
+  const pre=S?("YAPIOS – "+S.name):"";
+  openModal(`<span class="tag">Online veya yüz yüze · 45 dk</span><h3 id="mTitle" style="font-size:24px;margin:12px 0 6px">Tanıtım ve demo randevusu</h3><p class="note" style="font-size:15px;margin-bottom:18px">${plan?esc(plan)+" paketi için":"Size uygun gün ve saati seçin;"} Onur Dikmen ile birebir görüşme planlayın.</p>
+  <form id="rvF" style="display:grid;gap:16px" novalidate>
+   <label class="f">Konu<select id="rvT">${opts.map(o=>`<option${o===pre?" selected":""}>${esc(o)}</option>`).join("")}</select></label>
+   <div><div class="f" style="margin-bottom:8px">Gün <em>*</em></div><div class="slots days" id="rvD">${days.map(d=>`<button type="button" data-d="${ymd(d)}">${GUN[d.getDay()]}<small>${d.getDate()} ${AY[d.getMonth()]}</small></button>`).join("")}</div></div>
+   <div><div class="f" style="margin-bottom:8px">Saat <em>*</em></div><div class="slots" id="rvS">${SITE_DATA.saas.slots.map(t=>`<button type="button" data-t="${t}">${t}</button>`).join("")}</div></div>
+   <div class="two"><label class="f">Görüşme şekli<select id="rvW"><option>Online (Google Meet / Zoom)</option><option>Yüz yüze – Ordu ofis</option><option>Yüz yüze – firmanızda</option></select></label><label class="f">Firma <em>*</em><input id="rvC" autocomplete="organization"></label></div>
+   <div class="two"><label class="f">Ad soyad <em>*</em><input id="rvN" autocomplete="name"></label><label class="f">Telefon <em>*</em><input id="rvP" type="tel" autocomplete="tel"></label></div>
+   <p id="rvE" class="note" hidden style="color:#b42318"></p>
+   <button class="btn pri" type="submit">Randevuyu oluştur</button></form><div id="rvOk"></div>`);
+  const pick=(box,attr,set)=>$(box).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(box).querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));set(b.dataset[attr])});
+  pick("#rvD","d",v=>day=v);pick("#rvS","t",v=>slot=v);
+  $("#rvF").addEventListener("submit",se=>{se.preventDefault();const r={topic:$("#rvT").value,day,slot,way:$("#rvW").value,co:$("#rvC").value.trim(),name:$("#rvN").value.trim(),tel:$("#rvP").value.trim(),plan:plan||"",at:new Date().toLocaleString("tr-TR")};
+    const miss=[];if(!day)miss.push("gün");if(!slot)miss.push("saat");if(!r.co)miss.push("firma");if(!r.name)miss.push("ad soyad");if(r.tel.replace(/\D/g,"").length<10)miss.push("telefon");
+    if(miss.length){$("#rvE").textContent="Lütfen seçin / doldurun: "+miss.join(", ")+".";$("#rvE").hidden=false;return}
+    const l=store.get("ulgen_randevu",[]);l.push(r);store.set("ulgen_randevu",l);
+    const tr=day.split("-").reverse().join(".");const ev={id:"rv"+Date.now(),title:"Ülgen Yazılım tanıtım – "+r.topic,desc:r.topic+(r.plan?" ("+r.plan+")":"")+" · "+r.way,date:day,time:slot,hours:.75,format:r.way};
+    const msg=`Merhaba Onur Bey, tanıtım randevusu talep ediyorum.\nKonu: ${r.topic}${r.plan?"\nPaket: "+r.plan:""}\nTarih: ${tr} ${slot}\nŞekil: ${r.way}\nFirma: ${r.co}\nAd: ${r.name}\nTelefon: ${r.tel}`;
+    $("#rvF").remove();$("#rvOk").innerHTML=`<div class="ok"><b>${tr} ${esc(slot)} için randevu talebiniz hazır.</b><span class="note" style="font-size:14px">Onay için WhatsApp'tan iletin; Ülgen Yazılım randevuyu teyit edip görüşme bağlantısını gönderecektir.</span><div class="acts"><a class="btn pri" href="${wa(msg)}" target="_blank" rel="noopener">WhatsApp ile onaya gönder</a><a class="btn" href="${gcal(ev)}" target="_blank" rel="noopener">Google Takvim'e ekle</a><button class="btn" type="button" id="rvIcs">Outlook için .ics kopyala</button></div><pre class="ics" id="rvIcsT" hidden></pre></div>`;
+    $("#rvIcs").addEventListener("click",async()=>{const t=ics(ev);const ok=await copy(t);$("#rvIcsT").textContent=t;$("#rvIcsT").hidden=false;$("#rvIcs").textContent=ok?"Kopyalandı":"Aşağıdaki metni kopyalayın"})});
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-randevu]");if(b){e.stopPropagation();openRandevu(b.dataset.randevu,b.dataset.plan)}},true);
+/* demo sitelerinden dönüş: ...#randevu veya #randevu-muteahhit */
+function hashRandevu(){const h=location.hash.slice(1);if(h==="randevu"||h.startsWith("randevu-"))setTimeout(()=>openRandevu(h.slice(8),""),0)}
+addEventListener("hashchange",hashRandevu);
 
 /* eğitim takvimi */
 const AY=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
@@ -590,6 +645,7 @@ $("#demoForm").addEventListener("submit",e=>{e.preventDefault();
   e.target.reset();renderMine()});
 $("#copyCsv").addEventListener("click",async()=>{const l=store.get("ulgen_demo",[]);const h=["Tarih","Ad","Firma","Telefon","E-posta","Çözüm","Tercih","Not"];const rows=l.map(r=>[r.at,r.name,r.co,r.tel,r.mail,r.sol,r.when,r.note].map(v=>'"'+String(v||"").replace(/"/g,'""')+'"').join(";"));const ok=await copy([h.join(";"),...rows].join("\n"));$("#copyCsv").textContent=ok?"CSV kopyalandı":"Kopyalanamadı"});
 renderMine();
+hashRandevu();
 }
 </script>
 </body>
