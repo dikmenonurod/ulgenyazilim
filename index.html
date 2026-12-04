@@ -142,8 +142,8 @@ p{margin:0}a{color:inherit}
 .strip{background:var(--bg2);border-bottom:1px solid var(--line);padding:30px 0}
 .strip p{text-align:center;color:var(--mute);font-size:14px;margin-bottom:16px}
 .logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.logos img,.ref .h img{max-height:34px;max-width:78%;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}.logos a:hover img{filter:none;opacity:1}
-.ref .h img{max-height:30px;max-width:150px;filter:none;opacity:1}
+.logos a{min-height:84px!important;box-shadow:var(--sh);transition:transform .2s,border-color .2s}.logos a:hover{transform:translateY(-2px)}
+.logos img{width:78%;height:46px;object-fit:contain}
 .logos a{display:grid;place-items:center;min-height:62px;border-radius:14px;background:#fff;border:1px solid var(--line);font:800 17px "Plus Jakarta Sans",sans-serif;letter-spacing:.04em;text-decoration:none;color:var(--ink2);text-align:center;padding:6px}
 .logos a:hover{border-color:var(--em)}
 @media(max-width:700px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.logos a:last-child:nth-child(odd){grid-column:1/-1}}
@@ -160,8 +160,9 @@ p{margin:0}a{color:inherit}
 .pill2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
 .pill2 div{padding:18px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}.pill2 h4{font-size:16px;margin-bottom:6px}.pill2 p{font-size:14px;color:var(--mute)}
 .founder{padding:28px}
-.fhead{display:flex;gap:18px;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
-.mono{flex:none;width:92px;height:92px;border-radius:20px;background:linear-gradient(160deg,var(--sage2),var(--sage));display:grid;place-items:center;font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--cream);box-shadow:inset 0 0 0 2px rgba(255,255,255,.15)}
+.fhead>div{flex:1 1 240px}
+.fhead{display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.mono{flex:none;width:120px;height:120px;object-fit:cover;border-radius:24px;box-shadow:0 12px 28px -14px rgba(20,45,36,.5),0 0 0 4px #fff,0 0 0 5px var(--line);background:linear-gradient(160deg,var(--sage2),var(--sage));display:grid;place-items:center;font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--cream);box-shadow:inset 0 0 0 2px rgba(255,255,255,.15)}
 .founder blockquote{margin:20px 0 0;color:var(--ink2);font-size:15px}
 .founder blockquote p+p{margin-top:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chips span{padding:6px 12px;border-radius:9px;background:var(--soft);border:1px solid var(--line);font-size:13px}
@@ -180,7 +181,7 @@ p{margin:0}a{color:inherit}
     </div>
   </div>
   <div class="card founder" id="kurucu">
-    <div class="fhead"><div class="mono" aria-hidden="true">OD</div><div><span class="tag">Kurucu / Yazılım Danışmanı</span><h3 style="font-size:26px;margin-top:8px">Onur Dikmen</h3><p class="note" style="font-size:14px">Yazılım mimarı · PSM I Professional Scrum Master · Agile & Jira eğitmeni</p></div></div>
+    <div class="fhead"><img class="mono" src="assets/onur-dikmen.webp" alt="Onur Dikmen, Ülgen Yazılım kurucusu" width="120" height="120"><div><span class="tag">Kurucu / Yazılım Danışmanı</span><h3 style="font-size:26px;margin-top:8px">Onur Dikmen</h3><p class="note" style="font-size:14px">Yazılım mimarı · PSM I Professional Scrum Master · Agile & Jira eğitmeni</p></div></div>
     <blockquote>
       <p>“Ülgen Yazılım'ı 2008'de kurarken hedefimiz, işletmelerin kararlarını tahminlerden kurtarıp veriye ve otomasyona dayandırmaktı. Amadeus ekosisteminde geçirdiğim 8 yılı aşkın süre, yüksek erişilebilirlikli sistemlerin nasıl kurulduğunu öğretti.”</p>
       <p>“Bugün inşaat için 3D/2D maliyet simülasyonu yazılımları, turizm işletmeleri için otel ve POS çözümleri, kurumlara Agile/Scrum ve Jira eğitimleri, markalara web ve sosyal medya danışmanlığı sunuyoruz.”</p>
@@ -311,7 +312,11 @@ p{margin:0}a{color:inherit}
 <style>
 .refs{background:var(--bg2);border-block:1px solid var(--line)}
 .rgrid{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:dense;margin-top:32px}
-.ref{padding:24px;display:flex;flex-direction:column;gap:12px}
+.ref{padding:0;display:flex;flex-direction:column;overflow:hidden;transition:transform .25s,box-shadow .25s}.ref:hover{transform:translateY(-3px);box-shadow:0 22px 44px -24px rgba(20,45,36,.35)}
+.ref .lg{height:124px;display:grid;place-items:center;padding:20px;background:linear-gradient(180deg,#fbfcfc,var(--soft));border-bottom:1px solid var(--line)}
+.ref .lg img{width:72%;height:72px;object-fit:contain}
+.ref .lg .wm{font:800 30px "Plus Jakarta Sans",sans-serif;letter-spacing:.08em;color:#1c2a5a}
+.ref .rb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .ref .h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .ref .h b{font:800 21px "Plus Jakarta Sans",sans-serif;letter-spacing:.03em}
 .ref p{color:var(--ink2);font-size:15px}
@@ -495,13 +500,13 @@ const SITE_DATA = {
     {y:"2024–Bugün",s:"YAPIOS & bulut sistemler",t:"YAPIOS inşaat SaaS, 3D maliyet simülasyonu ve bulut otel sistemleri",d:"İnşaat sektöründeki maliyet kontrolü ihtiyacına yanıt olarak geliştirdiğimiz 3D/2D yapı planlama ve maliyet simülasyonu yazılımlarıyla müteahhitlere öngörülebilir bütçe yönetimi sunuyoruz.",h:["Kalafatlar ile inşaat maliyet ve süreç dijitalleştirme","Metraj, hakediş ve fireyi birleştiren simülasyon motoru","Bulut tabanlı otel ve adisyon sistemleri"]}
   ],
   refs: [
-    {n:"AMADEUS",logo:"logos/amadeus.svg",wide:true,k:"Turizm & GDS",d:"Global turizm ve rezervasyon teknolojileri ekosisteminde sistem entegrasyonları, yüksek ölçekli veri akışı ve otel/acente yazılım süreçlerinde deneyim.",tags:["Turizm sistemleri","API & GDS entegrasyonu"]},
-    {n:"AYGAZ",logo:"logos/aygaz.svg",k:"Agile & süreç",d:"Kurumsal çevik dönüşümde Agile/Scrum pratiklerinin yaygınlaştırılması, Jira iş akışı optimizasyonu ve ekipler arası teslim hızını artıran danışmanlık.",tags:["Agile dönüşüm","Jira & Scrum"]},
-    {n:"PETROL OFİSİ",logo:"logos/petrol-ofisi.svg",k:"Kurumsal çeviklik",d:"Büyük ölçekli operasyon ve teknoloji ekiplerinde Scrum kurulumu, dijital iş takibi otomasyonları ve kurumsal eğitim programları.",tags:["Scrum eğitimleri","Süreç otomasyonu"]},
-    {n:"İBB",logo:"logos/ibb.svg",k:"Kamu & dijital dönüşüm",d:"Kamu ölçeğinde ekiplerin çevik çalışma pratiklerine geçişi, Jira ile iş takibinin standartlaştırılması ve eğitim programları.",tags:["Kamu dönüşümü","Jira eğitimleri"]},
-    {n:"KALAFATLAR",logo:"logos/kalafatlar.svg",k:"İnşaat & maliyet",d:"İnşaat projelerinde maliyet kontrolü, metraj ve hakediş süreçlerinin dijitalleştirilmesi; simülasyon tabanlı bütçe yönetimi çalışmaları.",tags:["İnşaat yazılımı","Maliyet simülasyonu"],wide:true},
-    {n:"KARTACA",logo:"logos/kartaca.svg",k:"Teknoloji iş birliği",d:"Yazılım geliştirme ve kurumsal teknoloji projelerinde danışmanlık ve iş birliği.",tags:["Yazılım geliştirme","Danışmanlık"]},
-    {n:"DEMİRÖREN",logo:"logos/demiroren.svg",k:"Kurumsal iş birliği",d:"Kurumsal süreçlerin dijitalleştirilmesi ve çevik çalışma pratiklerine yönelik danışmanlık iş birliği.",tags:["Dijital dönüşüm","Agile danışmanlık"]}
+    {n:"AMADEUS",logo:"",wide:true,k:"Turizm & GDS",d:"Global turizm ve rezervasyon teknolojileri ekosisteminde sistem entegrasyonları, yüksek ölçekli veri akışı ve otel/acente yazılım süreçlerinde deneyim.",tags:["Turizm sistemleri","API & GDS entegrasyonu"]},
+    {n:"AYGAZ",logo:"logos/aygaz.webp",k:"Agile & süreç",d:"Kurumsal çevik dönüşümde Agile/Scrum pratiklerinin yaygınlaştırılması, Jira iş akışı optimizasyonu ve ekipler arası teslim hızını artıran danışmanlık.",tags:["Agile dönüşüm","Jira & Scrum"]},
+    {n:"PETROL OFİSİ",logo:"logos/petrol-ofisi.webp",k:"Kurumsal çeviklik",d:"Büyük ölçekli operasyon ve teknoloji ekiplerinde Scrum kurulumu, dijital iş takibi otomasyonları ve kurumsal eğitim programları.",tags:["Scrum eğitimleri","Süreç otomasyonu"]},
+    {n:"İBB",logo:"logos/ibb.webp",k:"Kamu & dijital dönüşüm",d:"Kamu ölçeğinde ekiplerin çevik çalışma pratiklerine geçişi, Jira ile iş takibinin standartlaştırılması ve eğitim programları.",tags:["Kamu dönüşümü","Jira eğitimleri"]},
+    {n:"KALAFATLAR",logo:"logos/kalafatlar.webp",k:"İnşaat & maliyet",d:"İnşaat projelerinde maliyet kontrolü, metraj ve hakediş süreçlerinin dijitalleştirilmesi; simülasyon tabanlı bütçe yönetimi çalışmaları.",tags:["İnşaat yazılımı","Maliyet simülasyonu"],wide:true},
+    {n:"KARTACA",logo:"logos/kartaca.webp",k:"Teknoloji iş birliği",d:"Yazılım geliştirme ve kurumsal teknoloji projelerinde danışmanlık ve iş birliği.",tags:["Yazılım geliştirme","Danışmanlık"]},
+    {n:"DEMİRÖREN",logo:"logos/demiroren.webp",k:"Kurumsal iş birliği",d:"Kurumsal süreçlerin dijitalleştirilmesi ve çevik çalışma pratiklerine yönelik danışmanlık iş birliği.",tags:["Dijital dönüşüm","Agile danışmanlık"]}
   ]
 };
 const ICONS={build:'<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 10h.01M15 10h.01"/>',hotel:'<path d="M3 21V5h12v16M15 9h6v12M7 9h4M7 13h4M7 17h4M3 21h18"/>',cart:'<path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',loop:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',flow:'<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h5a3 3 0 0 1 3 3v6"/>',mega:'<path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1ZM17 8a5 5 0 0 1 0 8"/>'};
@@ -622,9 +627,9 @@ renderCal();
 
 /* referanslar */
 /* logo dosyası varsa (logos/ klasörü) yazı yerine logoyu göster */
-function withLogo(el){const img=el.querySelector("img[data-logo]");if(!img)return;img.addEventListener("load",()=>{const t=el.querySelector(".wm");if(t)t.hidden=true;img.hidden=false});img.addEventListener("error",()=>img.remove());img.src=img.dataset.logo}
+function withLogo(el){const img=el.querySelector("img[data-logo]");if(!img)return;img.addEventListener("load",()=>{const t=img.parentElement.querySelector(".wm");if(t)t.hidden=true;img.hidden=false});img.addEventListener("error",()=>img.remove());img.src=img.dataset.logo}
 $("#logos").innerHTML=SITE_DATA.refs.map(r=>`<a href="#referanslar" aria-label="${esc(r.n)}"><img data-logo="${esc(r.logo||"")}" alt="${esc(r.n)} logosu" hidden><span class="wm">${esc(r.n)}</span></a>`).join("");
-$("#refs").innerHTML=SITE_DATA.refs.map(r=>`<article class="card ref${r.wide?" wide":""}"><div class="h"><span><img data-logo="${esc(r.logo||"")}" alt="${esc(r.n)} logosu" hidden><b class="wm">${esc(r.n)}</b></span><span class="tag">${esc(r.k)}</span></div><p>${esc(r.d)}</p><div class="techs">${r.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></article>`).join("");
+$("#refs").innerHTML=SITE_DATA.refs.map(r=>`<article class="card ref${r.wide?" wide":""}"><div class="lg">${r.logo?`<img data-logo="${esc(r.logo)}" alt="${esc(r.n)} logosu" hidden>`:""}<span class="wm">${esc(r.n)}</span></div><div class="rb"><div class="h"><b>${esc(r.n)}</b><span class="tag">${esc(r.k)}</span></div><p>${esc(r.d)}</p><div class="techs">${r.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div></div></article>`).join("");
 document.querySelectorAll("#logos a,#refs .ref").forEach(el=>{if(el.querySelector("img[data-logo]")?.dataset.logo)withLogo(el)});
 
 /* kartvizit kopyalama */
