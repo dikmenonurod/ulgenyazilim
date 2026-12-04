@@ -15,5 +15,5 @@ Projeler, demo adresleri (`demoUrl`), eğitim takvimi, tarihçe ve referanslar `
 - Filtrelenebilir çözüm ve demo vitrini
 - İnşaat maliyet simülatörü
 - Eğitim takvimi (kayıt, Google Takvim, .ics)
-- Referanslar: Amadeus, Aygaz, Petrol Ofisi, İBB, Kalafatlar
+- Referanslar: Amadeus, Aygaz, Petrol Ofisi, İBB, Kalafatlar, Kartaca, Demirören (logolar için `logos/README.md`)
 - Kartvizit tarzı iletişim ve WhatsApp'a iletilen demo talep formu
