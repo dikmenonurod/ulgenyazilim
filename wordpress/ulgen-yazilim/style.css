@@ -1,0 +1,17 @@
+/*
+Theme Name: Ülgen Yazılım
+Theme URI: https://github.com/dikmenonurod/ulgenyazilim
+Author: Ülgen Yazılım — Onur Dikmen
+Author URI: https://ulgenyasilim.com.tr
+Description: Ülgen Yazılım kurumsal teması. Etkinleştirildiği anda tanıtım sitesi hazır gelir: çözüm ve demo vitrini, YAPIOS SaaS paketleri (aylık/yıllık, 14 gün deneme), eğitim ve hizmet fiyatları, eğitim takvimi, referanslar ve kartvizit tarzı iletişim. Tüm içerik WordPress panelindeki "Ülgen Yazılım" menüsünden, metin ve iletişim bilgileri Görünüm → Özelleştir'den yönetilir. Demo, randevu, deneme ve eğitim talepleri panelde "Talepler" altında toplanır ve e-postayla bildirilir.
+Version: 1.0.0
+Requires at least: 6.2
+Tested up to: 6.9
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ulgen
+Tags: business, one-column, custom-logo, custom-menu, translation-ready, full-width-template
+*/
+
+/* Ana stiller assets/css/site.css dosyasındadır. */
