@@ -78,7 +78,7 @@ add_action(
 			'ajax'  => admin_url( 'admin-ajax.php' ),
 			'nonce' => wp_create_nonce( 'ulgen_lead' ),
 		);
-		$data = is_front_page() ? ulgen_site_data() : new stdClass();
+		$data = ( is_front_page() && function_exists( 'ulgen_site_data' ) ) ? ulgen_site_data() : new stdClass();
 		wp_add_inline_script(
 			'ulgen-site',
 			'window.ULGEN_AJAX=' . wp_json_encode( $boot ) . ';window.ULGEN_DATA=' . wp_json_encode( $data ) . ';',

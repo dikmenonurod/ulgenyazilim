@@ -2,7 +2,7 @@
 /**
  * Panelde girilen içerikten ön yüzün kullandığı veri nesnesini (window.ULGEN_DATA) üretir.
  *
- * @package Ulgen
+ * @package UlgenYonetim
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -23,6 +23,12 @@ function ulgen_items( $type ) {
 /** Satır satır listeyi diziye çevirir. */
 function ulgen_lines( $text ) {
 	return array_values( array_filter( array_map( 'trim', preg_split( '/\r\n|\r|\n/', (string) $text ) ) ) );
+}
+
+/** Liste alanı (satır satır; eski virgüllü kayıtları da okur). */
+function ulgen_list( $text ) {
+	$text = (string) $text;
+	return false === strpos( $text, "\n" ) && false !== strpos( $text, ',' ) ? ulgen_csv( $text ) : ulgen_lines( $text );
 }
 
 /** Virgüllü listeyi diziye çevirir. */
@@ -64,7 +70,8 @@ function ulgen_site_data() {
 			'form'     => ulgen_meta( $p->ID, 'form' ),
 			'icon'     => ulgen_meta( $p->ID, 'icon' ) ? ulgen_meta( $p->ID, 'icon' ) : 'gear',
 			'desc'     => ulgen_meta( $p->ID, 'desc' ),
-			'tech'     => ulgen_csv( ulgen_meta( $p->ID, 'tech' ) ),
+			'tech'     => ulgen_list( ulgen_meta( $p->ID, 'tech' ) ),
+			'image'    => ulgen_meta( $p->ID, 'image' ) ? (string) wp_get_attachment_image_url( (int) ulgen_meta( $p->ID, 'image' ), 'large' ) : '',
 			'demoUrl'  => ulgen_meta( $p->ID, 'demoUrl' ),
 			'features' => ulgen_lines( ulgen_meta( $p->ID, 'features' ) ),
 			'scenario' => ulgen_meta( $p->ID, 'scenario' ),
@@ -110,7 +117,7 @@ function ulgen_site_data() {
 		if ( empty( $svc_items[ $k ] ) ) {
 			continue;
 		}
-		$services[] = array( 'id' => $k, 'name' => $name, 'note' => ulgen_mod( 'svc_note_' . $k ), 'items' => $svc_items[ $k ] );
+		$services[] = array( 'id' => $k, 'name' => $name, 'note' => function_exists( 'ulgen_mod' ) ? ulgen_mod( 'svc_note_' . $k ) : '', 'items' => $svc_items[ $k ] );
 	}
 
 	$trainings = array();
@@ -144,7 +151,10 @@ function ulgen_site_data() {
 
 	$refs = array();
 	foreach ( ulgen_items( 'ulgen_referans' ) as $p ) {
-		$logo = get_the_post_thumbnail_url( $p, 'medium_large' );
+		$logo = ulgen_meta( $p->ID, 'logo' ) ? wp_get_attachment_image_url( (int) ulgen_meta( $p->ID, 'logo' ), 'medium_large' ) : '';
+		if ( ! $logo ) {
+			$logo = get_the_post_thumbnail_url( $p, 'medium_large' );
+		}
 		if ( ! $logo ) {
 			$logo = ulgen_meta( $p->ID, 'logo_url' );
 		}
@@ -153,7 +163,8 @@ function ulgen_site_data() {
 			'logo' => $logo ? $logo : '',
 			'k'    => ulgen_meta( $p->ID, 'k' ),
 			'd'    => ulgen_meta( $p->ID, 'd' ),
-			'tags' => ulgen_csv( ulgen_meta( $p->ID, 'tags' ) ),
+			'tags' => ulgen_list( ulgen_meta( $p->ID, 'tags' ) ),
+			'url'  => ulgen_meta( $p->ID, 'url' ),
 			'wide' => '1' === ulgen_meta( $p->ID, 'wide' ),
 		);
 	}
@@ -161,19 +172,24 @@ function ulgen_site_data() {
 	return apply_filters(
 		'ulgen_site_data',
 		array(
-			'phone'       => ulgen_phone_digits(),
-			'email'       => ulgen_mod( 'email' ),
+			'phone'       => preg_replace( '/\D/', '', (string) ulgen_opt( 'whatsapp' ) ),
+			'email'       => ulgen_opt( 'email' ),
 			'categories'  => $cats,
 			'projects'    => $projects,
-			'formOptions' => ulgen_lines( ulgen_mod( 'form_options' ) ),
+			'formOptions' => ulgen_lines( function_exists( 'ulgen_mod' ) ? ulgen_mod( 'form_options' ) : '' ),
 			'saas'        => array(
-				'slots'    => ulgen_csv( ulgen_mod( 'saas_slots' ) ),
+				'slots'    => ulgen_csv( function_exists( 'ulgen_mod' ) ? ulgen_mod( 'saas_slots' ) : '10:00, 11:00, 14:00, 15:00' ),
 				'segments' => $segments,
 			),
 			'services'    => $services,
 			'trainings'   => $trainings,
 			'milestones'  => $milestones,
 			'refs'        => $refs,
+			'kvkk'        => array(
+				'required' => '1' === ulgen_opt( 'kvkk_required' ),
+				'text'     => ulgen_opt( 'kvkk_text' ),
+				'url'      => ulgen_opt( 'kvkk_page' ) ? get_permalink( (int) ulgen_opt( 'kvkk_page' ) ) : '',
+			),
 		)
 	);
 }

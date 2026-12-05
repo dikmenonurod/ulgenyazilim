@@ -18,10 +18,6 @@ function ulgen_defaults() {
 		'email'          => 'onur@ulgenyasilim.com.tr',
 		'address'        => 'Selimiye Erkoçak Sok. No 39 Daire 1',
 		'city'           => 'Ordu',
-		'notify_email'   => 'dikmenonur@gmail.com',
-		'wa_notify_phone' => '905537314404',
-		'wa_notify_key'  => '',
-		'notify_webhook' => '',
 		'header_cta'     => 'Demo talep et',
 
 		'hero_tag'       => "2008'den bu yana kurumsal yazılım ve Agile dönüşüm",
@@ -116,12 +112,6 @@ function ulgen_founder_photo() {
  */
 function ulgen_anchor( $hash ) {
 	return ( is_front_page() ? '' : home_url( '/' ) ) . $hash;
-}
-
-/** Bildirim e-postası. */
-function ulgen_notify_email() {
-	$e = sanitize_email( ulgen_mod( 'notify_email' ) );
-	return $e ? $e : get_option( 'admin_email' );
 }
 
 /** Koç amblemi (inline SVG <use>). */

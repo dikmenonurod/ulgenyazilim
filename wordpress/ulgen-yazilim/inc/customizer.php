@@ -12,28 +12,21 @@ add_action(
 	function ( WP_Customize_Manager $wp ) {
 		$d = ulgen_defaults();
 
-		$wp->add_panel( 'ulgen', array( 'title' => __( 'Ülgen Yazılım', 'ulgen' ), 'priority' => 20 ) );
+		$wp->add_panel(
+			'ulgen',
+			array(
+				'title'       => __( 'Ülgen Yazılım', 'ulgen' ),
+				'priority'    => 20,
+				'description' => __( 'Sitedeki metinler ve kurucu bilgileri. İletişim, bildirim, renk, özel CSS ve KVKK ayarları: Ülgen Panel → Ayarlar.', 'ulgen' ),
+			)
+		);
 
 		$sections = array(
 			'ulgen_contact' => array(
-				__( 'İletişim ve kartvizit', 'ulgen' ),
+				__( 'Marka', 'ulgen' ),
 				array(
 					'brand_tagline' => array( __( 'Logo altı yazı', 'ulgen' ), 'text' ),
-					'phone'         => array( __( 'Telefon (görünen)', 'ulgen' ), 'text' ),
-					'whatsapp'      => array( __( 'WhatsApp numarası (ülke koduyla, örn. 905537314404)', 'ulgen' ), 'text' ),
-					'email'         => array( __( 'E-posta', 'ulgen' ), 'text' ),
-					'address'       => array( __( 'Adres', 'ulgen' ), 'text' ),
-					'city'          => array( __( 'Şehir', 'ulgen' ), 'text' ),
 					'header_cta'    => array( __( 'Üst menü buton yazısı', 'ulgen' ), 'text' ),
-				),
-			),
-			'ulgen_notify'  => array(
-				__( 'Talep bildirimleri (e-posta ve WhatsApp)', 'ulgen' ),
-				array(
-					'notify_email'    => array( __( 'Bildirim e-postası', 'ulgen' ), 'text' ),
-					'wa_notify_phone' => array( __( 'WhatsApp bildirimi gidecek numara (ülke koduyla, örn. 905537314404)', 'ulgen' ), 'text' ),
-					'wa_notify_key'   => array( __( 'CallMeBot API anahtarı (WhatsApp bildirimi için; nasıl alınır: Ülgen Yazılım → Kontrol paneli)', 'ulgen' ), 'text' ),
-					'notify_webhook'  => array( __( 'İsteğe bağlı webhook adresi (Zapier, Make, n8n…)', 'ulgen' ), 'text' ),
 				),
 			),
 			'ulgen_hero'    => array(

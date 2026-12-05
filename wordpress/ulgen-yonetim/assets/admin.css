@@ -1,0 +1,46 @@
+/* Ülgen Panel — yönetim ekranları */
+.ulgen-wrap{max-width:1180px}
+.ulgen-hero{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin:14px 0 8px;padding:22px 26px;border-radius:14px;background:linear-gradient(120deg,#0a8a5f,#2f6a57);color:#fff}
+.ulgen-hero h1{color:#fff;font-size:26px;margin:0 0 4px;padding:0}.ulgen-hero p{margin:0;color:#d9efe6;font-size:14px}
+.ulgen-hero .button{border-color:#fff}.ulgen-hero .button-primary{background:#fff;color:#0a6a49}.ulgen-hero .button:not(.button-primary){background:transparent;color:#fff}
+.ulgen-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:10px 0 14px}
+.ulgen-stat{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;padding:16px;border-radius:12px;background:#fff;border:1px solid #dcdcde;text-decoration:none;color:#1d2327}
+.ulgen-stat:hover{border-color:#0a8a5f}.ulgen-stat .dashicons{grid-row:span 2;width:40px;height:40px;font-size:22px;line-height:40px;text-align:center;border-radius:10px;background:#e7f4ee;color:#0a8a5f}
+.ulgen-stat b{font-size:24px;line-height:1.1}.ulgen-stat span:last-child{color:#646970;font-size:13px}
+.ulgen-stat.is-accent .dashicons{background:#fff1e6;color:#b45309}
+.ulgen-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.ulgen-tile{display:flex;gap:14px;padding:16px;border-radius:12px;background:#fff;border:1px solid #dcdcde}
+.ulgen-tile>.dashicons{flex:none;width:38px;height:38px;font-size:20px;line-height:38px;text-align:center;border-radius:10px;background:#f0f6f3;color:#0a8a5f}
+.ulgen-tile h3{margin:0 0 4px;font-size:15px}.ulgen-tile h3 small{color:#646970;font-weight:400}.ulgen-tile p{margin:0 0 8px;color:#646970}
+.ulgen-card{background:#fff;border:1px solid #dcdcde;border-radius:12px;padding:6px 22px 18px;margin:14px 0}
+.ulgen-card h2 .dashicons{color:#0a8a5f}
+.ulgen-help ol{margin-left:18px}
+.ulgen-grid2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:960px){.ulgen-grid2{grid-template-columns:1fr}}
+.ulgen-checks,.ulgen-radios{display:grid;gap:8px;margin:12px 0;padding:12px 14px;border-radius:10px;background:#f6f7f7}
+.ulgen-checks .count{color:#646970}
+.nav-tab-wrapper+.ulgen-card{margin-top:0;border-top-left-radius:0}
+
+/* Alan düzenleyicisi */
+.ulgen-intro{margin:6px 0 14px;padding:10px 12px;border-left:3px solid #0a8a5f;background:#f0f6f3;color:#1d2327}
+.ulgen-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+.ulgen-field.is-wide{grid-column:1/-1}
+@media(max-width:900px){.ulgen-fields{grid-template-columns:1fr}}
+.ulgen-label{display:block;font-weight:600;margin-bottom:6px}
+.ulgen-field input.regular-text,.ulgen-field select{width:100%;max-width:none}
+.ulgen-field .description{margin-top:6px}
+.ulgen-check{display:flex;align-items:center;gap:8px;font-weight:600;padding-top:24px}
+.ulgen-money{display:flex;align-items:center;max-width:260px;border:1px solid #8c8f94;border-radius:4px;background:#fff}
+.ulgen-money span{padding:0 10px;color:#646970;font-weight:600}.ulgen-money input{border:0!important;box-shadow:none!important;width:100%}
+.ulgen-yearly{color:#0a6a49!important;font-weight:600}
+.ulgen-list{margin:0 0 8px;display:grid;gap:6px}
+.ulgen-list li{display:flex;align-items:center;gap:6px;margin:0;padding:4px 6px;border:1px solid #dcdcde;border-radius:8px;background:#fff}
+.ulgen-list li input{flex:1;border:0!important;box-shadow:none!important;max-width:none!important}
+.ulgen-handle{cursor:grab;color:#a7aaad}.ulgen-list .ui-sortable-helper{box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.ulgen-del{color:#b32d2e!important;cursor:pointer}
+.ulgen-add .dashicons,.button .dashicons{vertical-align:text-bottom;font-size:17px}
+.ulgen-image{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ulgen-image-prev{width:220px;height:110px;display:grid;place-items:center;border:1px dashed #c3c4c7;border-radius:10px;background:#f6f7f7;overflow:hidden}
+.ulgen-image-prev img{max-width:92%;max-height:92%;object-fit:contain}.ulgen-image-prev span{color:#8c8f94}
+.ulgen-order-tip{margin-top:14px}.ulgen-order-tip .dashicons{font-size:16px;vertical-align:text-bottom}
+.CodeMirror{min-height:280px;border:1px solid #dcdcde;border-radius:6px}

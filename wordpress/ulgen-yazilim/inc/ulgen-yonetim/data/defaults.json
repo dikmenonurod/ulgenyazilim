@@ -1,0 +1,783 @@
+{
+ "phone": "905537314404",
+ "email": "onur@ulgenyasilim.com.tr",
+ "categories": [
+  [
+   "all",
+   "Tümü"
+  ],
+  [
+   "insaat",
+   "İnşaat"
+  ],
+  [
+   "otel",
+   "Otel & Turizm"
+  ],
+  [
+   "web",
+   "Web & E-Ticaret"
+  ],
+  [
+   "agile",
+   "Agile & Jira"
+  ],
+  [
+   "sosyal",
+   "Sosyal Medya"
+  ],
+  [
+   "erp",
+   "ERP & Otomasyon"
+  ]
+ ],
+ "projects": [
+  {
+   "id": "yapios",
+   "cat": "insaat",
+   "title": "YAPIOS / BuilderOS",
+   "form": "YAPIOS / BuilderOS İnşaat Yazılımı",
+   "icon": "build",
+   "desc": "İnşaat yönetimi, 3D bina görselleştirme, kat planı, taşeron hakediş ve maliyet simülasyon platformu.",
+   "tech": [
+    "3D/2D",
+    "React",
+    ".NET",
+    "Bulut"
+   ],
+   "demoUrl": "https://demo.ulgenyasilim.com.tr/yapios",
+   "features": [
+    "Kat, m² ve malzeme kalitesine göre anlık maliyet ve nakit akışı simülasyonu",
+    "Taşeron sözleşmeleri, ilerleme yüzdeleri ve otomatik hakediş",
+    "Şantiye malzeme giriş-çıkış, stok ve fire uyarıları",
+    "Bütçe sapması ve gecikme için yönetici panelleri"
+   ],
+   "scenario": "Çok bloklu konut ve ticari projelerde tekliften anahtar teslime kârlılığı korur."
+  },
+  {
+   "id": "otel",
+   "cat": "otel",
+   "title": "Ülgen Otel & Adisyon POS",
+   "form": "Otel & Adisyon POS Sistemi",
+   "icon": "hotel",
+   "desc": "Bulut tabanlı ön büro, masa/oda siparişi, minibar ve personel performans takibi; Amadeus kanal entegrasyonu.",
+   "tech": [
+    "Bulut POS",
+    "Amadeus/GDS",
+    "Mobil"
+   ],
+   "demoUrl": "https://demo.ulgenyasilim.com.tr/otel-pos",
+   "features": [
+    "Rezervasyon kanallarıyla çift yönlü fiyat/müsaitlik senkronu",
+    "Restoran, bar ve spa harcamalarını oda folyosuna işleyen POS",
+    "Kat görevlisi bildirimli akıllı minibar ve stok takibi",
+    "Doluluk, RevPAR ve departman bazlı gelir raporları"
+   ],
+   "scenario": "Şehir otelleri ve tatil köylerinde check-out'u hızlandırır, adisyon kaçaklarını önler."
+  },
+  {
+   "id": "web",
+   "cat": "web",
+   "title": "Kurumsal Web & E-Ticaret",
+   "form": "Web Sitesi / E-Ticaret",
+   "icon": "cart",
+   "desc": "SEO uyumlu, yüksek hızlı kurumsal web siteleri ve özel entegrasyonlu B2B/B2C e-ticaret altyapıları.",
+   "tech": [
+    "SEO",
+    "Core Web Vitals",
+    "Sanal POS"
+   ],
+   "demoUrl": "https://demo.ulgenyasilim.com.tr/web-vitrin",
+   "features": [
+    "Kurumsal kimliğe özel UX/UI, tüm cihazlarla uyum",
+    "Sanal POS, pazaryeri, kargo ve muhasebe entegrasyonları",
+    "Teknik SEO ve dönüşüm hunisi optimizasyonu",
+    "Kolay içerik ve ürün yönetim paneli"
+   ],
+   "scenario": "Yeni dijital vitrin kuran veya e-ticareti büyüten markalar için anahtar teslim çözüm."
+  },
+  {
+   "id": "erp",
+   "cat": "erp",
+   "title": "ERP & Süreç Otomasyonu",
+   "form": "Özel Yazılım / ERP Otomasyonu",
+   "icon": "gear",
+   "desc": "Logo Tiger / Mikro entegrasyonları, hakediş ve puantaj otomasyonları, kuruma özel iş akışları.",
+   "tech": [
+    "Logo",
+    "Mikro",
+    ".NET",
+    "API"
+   ],
+   "demoUrl": "https://demo.ulgenyasilim.com.tr/otomasyon",
+   "features": [
+    "Logo Tiger ve Mikro ile çift yönlü veri entegrasyonu",
+    "Puantaj, hakediş ve onay akışlarının otomasyonu",
+    "Tekrarlayan iş süreçlerinin yazılımla hızlandırılması",
+    "Yönetim için karar destek panelleri"
+   ],
+   "scenario": "Excel ve e-posta ile yürüyen operasyonları izlenebilir, ölçülebilir hale getirir."
+  },
+  {
+   "id": "agile",
+   "cat": "agile",
+   "title": "Agile & Scrum Dönüşüm Danışmanlığı",
+   "form": "Agile / Jira Danışmanlığı ve Eğitimi",
+   "icon": "loop",
+   "desc": "Aygaz, Petrol Ofisi ve İBB gibi kurumlarda uygulanan çevik dönüşüm liderliği, Scrum eğitimleri ve koçluk.",
+   "tech": [
+    "Scrum",
+    "PSM I",
+    "OKR"
+   ],
+   "demoUrl": "",
+   "features": [
+    "Product Owner, Scrum Master ve ekipler için rol bazlı atölyeler",
+    "Gerçek projeler üzerinde sprint planlama, daily, review ve retro",
+    "Yönetim için çevik portföy ve OKR hizalaması",
+    "Dönüşüm sonrası olgunluk ölçümü"
+   ],
+   "scenario": "Büyük ekiplerde teslim süresini kısaltır, departmanlar arası duvarları kaldırır."
+  },
+  {
+   "id": "jira",
+   "cat": "agile",
+   "title": "Jira Eğitimleri & Otomasyon",
+   "form": "Agile / Jira Danışmanlığı ve Eğitimi",
+   "icon": "flow",
+   "desc": "“Jira nasıl kullanılır?” temel eğitimlerinden ileri seviye iş akışı tasarımı ve otomasyon kurallarına.",
+   "tech": [
+    "Jira",
+    "Confluence",
+    "Git/CI"
+   ],
+   "demoUrl": "",
+   "features": [
+    "Sıfırdan ileri seviyeye kullanıcı ve yönetici eğitimleri",
+    "Kuruma özel workflow, ekran, izin şeması ve SLA kuralları",
+    "Git ve CI/CD ile otomatik durum güncelleme kuralları",
+    "Velocity, kapasite ve darboğaz panoları"
+   ],
+   "scenario": "IT, İK, satın alma ve saha taleplerini tek standartta izlenebilir kılar."
+  },
+  {
+   "id": "sosyal",
+   "cat": "sosyal",
+   "title": "Sosyal Medya & Dijital Marka",
+   "form": "Sosyal Medya Danışmanlığı",
+   "icon": "mega",
+   "desc": "Kurumsal sosyal medya yönetimi, içerik kurgusu, hedef kitle analizi ve performans odaklı büyüme danışmanlığı.",
+   "tech": [
+    "LinkedIn",
+    "Instagram",
+    "YouTube"
+   ],
+   "demoUrl": "",
+   "features": [
+    "Kurumsal içerik takvimi ve görsel dil",
+    "B2B müşteri kazanımı odaklı iletişim kurgusu",
+    "Kampanya ve etkileşim analizi, aylık raporlama",
+    "Web ve e-ticaretle bütünleşik pazarlama hunisi"
+   ],
+   "scenario": "Kurumsal güvenilirliği dijitalde görünür kılar, düzenli nitelikli talep toplar."
+  }
+ ],
+ "formOptions": [
+  "YAPIOS SaaS Üyeliği",
+  "YAPIOS / BuilderOS İnşaat Yazılımı",
+  "Emlak Sitesi / Portal",
+  "Otel & Adisyon POS Sistemi",
+  "Web Sitesi / E-Ticaret",
+  "Özel Yazılım / ERP Otomasyonu",
+  "Agile / Jira Danışmanlığı ve Eğitimi",
+  "Sosyal Medya Danışmanlığı"
+ ],
+ "saas": {
+  "slots": [
+   "10:00",
+   "11:00",
+   "13:30",
+   "14:30",
+   "15:30",
+   "16:30"
+  ],
+  "segments": [
+   {
+    "id": "taseron",
+    "example": "12 kişilik kaba inşaat ekibi, 3 şantiyede günlük puantaj ve aylık hakediş → Profesyonel paket, yıllık ₺27.900 (ayda ≈ ₺2.325).",
+    "name": "Taşeron",
+    "demoUrl": "https://demo.ulgenyasilim.com.tr/yapios/taseron",
+    "desc": "Hakediş, puantaj, iş programı ve malzeme takibini sahadan telefonla yönetin.",
+    "plans": [
+     {
+      "name": "Başlangıç",
+      "who": "Tek ekip, küçük işler",
+      "monthly": 1290,
+      "features": [
+       "1 aktif şantiye",
+       "3 kullanıcı",
+       "Hakediş ve puantaj",
+       "Mobil saha uygulaması"
+      ]
+     },
+     {
+      "name": "Profesyonel",
+      "who": "Birden fazla iş yürüten ekipler",
+      "monthly": 2790,
+      "features": [
+       "5 aktif şantiye",
+       "10 kullanıcı",
+       "İş programı ve ilerleme %",
+       "Malzeme ve fire takibi",
+       "Excel / PDF raporlar"
+      ]
+     },
+     {
+      "name": "Premium",
+      "who": "Büyüyen taşeron firmalar",
+      "monthly": 4990,
+      "top": true,
+      "features": [
+       "Sınırsız şantiye",
+       "25 kullanıcı",
+       "Müteahhit ile ortak hakediş onayı",
+       "Logo / Mikro entegrasyonu",
+       "Öncelikli destek ve eğitim"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "muteahhit",
+    "example": "24 daireli konut projesi, 14 aylık şantiye, 9 taşeron → Profesyonel paket, yıllık ₺69.900 (ayda ≈ ₺5.825).",
+    "name": "Müteahhit",
+    "demoUrl": "https://demo.ulgenyasilim.com.tr/yapios/muteahhit",
+    "desc": "Proje maliyet simülasyonu, taşeron sözleşmeleri, nakit akışı ve daire satış takibi tek panelde.",
+    "plans": [
+     {
+      "name": "Başlangıç",
+      "who": "Tek projeli müteahhitler",
+      "monthly": 3490,
+      "features": [
+       "1 proje",
+       "5 kullanıcı",
+       "Maliyet ve bütçe takibi",
+       "Taşeron hakediş onayı"
+      ]
+     },
+     {
+      "name": "Profesyonel",
+      "who": "Eş zamanlı birkaç proje",
+      "monthly": 6990,
+      "features": [
+       "3 proje",
+       "15 kullanıcı",
+       "2D maliyet simülasyonu",
+       "Nakit akışı ve sapma uyarıları",
+       "Daire / bağımsız bölüm satış takibi"
+      ]
+     },
+     {
+      "name": "Premium",
+      "who": "Kurumsallaşan müteahhitler",
+      "monthly": 12990,
+      "top": true,
+      "features": [
+       "Sınırsız proje",
+       "40 kullanıcı",
+       "3D bina ve maliyet simülasyonu",
+       "Yönetici panoları ve raporlama",
+       "Öncelikli destek ve yerinde eğitim"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "firma",
+    "example": "Aynı anda 3 proje (2 konut sitesi + 1 ticari blok), 60 kullanıcı, Logo entegrasyonu → Kurumsal Pro, yıllık ₺189.900.",
+    "name": "İnşaat firması",
+    "demoUrl": "https://demo.ulgenyasilim.com.tr/yapios",
+    "desc": "Çok projeli inşaat şirketleri için ERP entegrasyonlu, 3D simülasyonlu kurumsal yönetim platformu.",
+    "plans": [
+     {
+      "name": "Kurumsal Başlangıç",
+      "who": "Orta ölçekli firmalar",
+      "monthly": 9990,
+      "features": [
+       "5 proje",
+       "25 kullanıcı",
+       "Satın alma ve stok",
+       "Taşeron ve hakediş yönetimi"
+      ]
+     },
+     {
+      "name": "Kurumsal Pro",
+      "who": "Çok şantiyeli firmalar",
+      "monthly": 18990,
+      "features": [
+       "15 proje",
+       "75 kullanıcı",
+       "3D/2D maliyet simülasyonu",
+       "Rol ve onay akışları",
+       "API erişimi"
+      ]
+     },
+     {
+      "name": "Premium Kurumsal",
+      "who": "Grup şirketleri",
+      "monthly": 34990,
+      "top": true,
+      "features": [
+       "Sınırsız proje ve kullanıcı",
+       "Logo / Mikro / ERP entegrasyonu",
+       "Özel geliştirme saatleri",
+       "Atanmış danışman, SLA destek",
+       "Agile & Jira ekip eğitimi"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "emlak",
+    "example": "5 danışmanlı ofis, 300 aktif ilan ve 2 inşaat projesinin satış sayfası → Ofis Pro, yıllık ₺14.900.",
+    "name": "Emlak sitesi",
+    "demoUrl": "https://demo.ulgenyasilim.com.tr/emlak",
+    "desc": "Emlak ofisleri ve inşaat projeleri için ilan sitesi, proje tanıtım sayfaları ve müşteri takibi (CRM).",
+    "plans": [
+     {
+      "name": "Vitrin",
+      "who": "Tek ofis",
+      "monthly": 690,
+      "features": [
+       "Kendi alan adınızda site",
+       "50 ilan",
+       "WhatsApp ve form talepleri",
+       "Mobil uyumlu tasarım"
+      ]
+     },
+     {
+      "name": "Ofis Pro",
+      "who": "Büyüyen emlak ofisleri",
+      "monthly": 1490,
+      "features": [
+       "500 ilan",
+       "5 danışman hesabı",
+       "Müşteri ve randevu takibi (CRM)",
+       "SEO ve Google haritası"
+      ]
+     },
+     {
+      "name": "Premium Portal",
+      "who": "Proje satışı yapan firmalar",
+      "monthly": 2990,
+      "top": true,
+      "features": [
+       "Sınırsız ilan",
+       "Proje tanıtım sayfaları ve 3D tur",
+       "Daire satış durumu tablosu",
+       "Sosyal medya entegrasyonu",
+       "Öncelikli destek"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "services": [
+  {
+   "id": "egitim",
+   "name": "Agile & Jira eğitimleri",
+   "note": "Kurum içi eğitimlerde içerik, şirketinizin gerçek projeleri ve Jira ortamı üzerinden uyarlanır. Katılımcılara sertifika verilir.",
+   "items": [
+    {
+     "name": "Agile & Scrum Temelleri",
+     "price": 14900,
+     "unit": "kişi · 2 gün (14 saat)",
+     "features": [
+      "Scrum rolleri, olayları ve artefaktları",
+      "Sprint planlama ve retrospektif simülasyonu",
+      "PSM I sınavına hazırlık notları",
+      "Açık sınıf, online veya Ordu"
+     ],
+     "cta": "egitim"
+    },
+    {
+     "name": "Jira Nasıl Kullanılır? Atölye",
+     "price": 6900,
+     "unit": "kişi · 1 gün (6 saat)",
+     "features": [
+      "Proje, pano ve iş akışı kurulumu",
+      "Filtreler, JQL ve raporlar",
+      "Temel otomasyon kuralları",
+      "Uygulamalı, kendi hesabınızda"
+     ],
+     "cta": "egitim"
+    },
+    {
+     "name": "Kurum içi grup eğitimi",
+     "price": 119000,
+     "unit": "grup · 2 gün, 15 kişiye kadar",
+     "features": [
+      "Agile/Scrum veya Jira, ya da ikisi birlikte",
+      "Şirketinizin gerçek projeleriyle uygulama",
+      "Eğitim sonrası 30 gün soru-cevap desteği",
+      "Ek katılımcı başına ₺5.900"
+     ],
+     "cta": "teklif",
+     "form": "Agile / Jira Danışmanlığı ve Eğitimi"
+    }
+   ]
+  },
+  {
+   "id": "danismanlik",
+   "name": "Agile dönüşüm & Jira",
+   "note": "Dönüşüm programları ölçülebilir hedeflerle başlar: teslim süresi, sprint hedefi tutturma oranı ve ekip memnuniyeti başta ve sonda ölçülür.",
+   "items": [
+    {
+     "name": "Agile koçluk günü",
+     "price": 22500,
+     "unit": "gün",
+     "features": [
+      "Ekip veya yönetim koçluğu",
+      "Scrum olaylarına eşlik ve geri bildirim",
+      "Olgunluk değerlendirmesi",
+      "Online veya yerinde"
+     ],
+     "cta": "randevu"
+    },
+    {
+     "name": "3 aylık dönüşüm programı",
+     "price": 240000,
+     "unit": "program · 1–3 ekip",
+     "features": [
+      "Mevcut durum analizi ve yol haritası",
+      "Rol bazlı eğitimler ve haftalık koçluk",
+      "Jira kurulum ve metrik panoları",
+      "Program sonu olgunluk raporu"
+     ],
+     "cta": "randevu"
+    },
+    {
+     "name": "Jira kurulum & otomasyon",
+     "price": 45000,
+     "unit": "proje · başlangıç",
+     "features": [
+      "Workflow, ekran ve izin şemaları",
+      "Git / CI/CD ve otomasyon kuralları",
+      "Velocity ve SLA panoları",
+      "Ekip yöneticisi eğitimi dahil"
+     ],
+     "cta": "teklif",
+     "form": "Agile / Jira Danışmanlığı ve Eğitimi"
+    }
+   ]
+  },
+  {
+   "id": "web",
+   "name": "Web & e-ticaret",
+   "note": "Siteler size teslim edilir ve kaynak kodu sizindir. Bakım paketi isteğe bağlıdır.",
+   "items": [
+    {
+     "name": "Kurumsal web sitesi",
+     "price": 39900,
+     "unit": "tek seferlik · 8 sayfaya kadar",
+     "features": [
+      "Özel tasarım, mobil uyumlu",
+      "Teknik SEO ve hız optimizasyonu",
+      "İletişim, WhatsApp ve randevu formu",
+      "Bakım: ₺1.490 / ay (isteğe bağlı)"
+     ],
+     "cta": "teklif",
+     "form": "Web Sitesi / E-Ticaret"
+    },
+    {
+     "name": "E-ticaret sitesi",
+     "price": 89900,
+     "unit": "tek seferlik · başlangıç",
+     "features": [
+      "Sanal POS, kargo ve fatura entegrasyonu",
+      "Ürün, stok ve kampanya yönetimi",
+      "Pazaryeri entegrasyonu (opsiyonel)",
+      "Bakım: ₺2.990 / ay (isteğe bağlı)"
+     ],
+     "cta": "teklif",
+     "form": "Web Sitesi / E-Ticaret"
+    },
+    {
+     "name": "Özel yazılım & entegrasyon",
+     "price": 2400,
+     "unit": "saat · veya proje bazlı",
+     "features": [
+      "Logo / Mikro / ERP entegrasyonu",
+      "Kuruma özel panel ve raporlar",
+      "API geliştirme",
+      "Sabit fiyatlı proje teklifi"
+     ],
+     "cta": "teklif",
+     "form": "Özel Yazılım / ERP Otomasyonu"
+    }
+   ]
+  },
+  {
+   "id": "sosyal",
+   "name": "Sosyal medya",
+   "note": "Sözleşmeler en az 3 aylıktır. Reklam bütçesi paket ücretine dahil değildir ve doğrudan platforma ödenir.",
+   "items": [
+    {
+     "name": "Başlangıç",
+     "price": 12900,
+     "unit": "ay · 2 platform",
+     "features": [
+      "Ayda 12 gönderi + 8 hikâye",
+      "İçerik takvimi ve görsel dil",
+      "Aylık performans raporu",
+      "Instagram + Facebook veya LinkedIn"
+     ],
+     "cta": "teklif",
+     "form": "Sosyal Medya Danışmanlığı"
+    },
+    {
+     "name": "Büyüme",
+     "price": 24900,
+     "unit": "ay · 3 platform",
+     "features": [
+      "Ayda 20 gönderi + 4 kısa video",
+      "Meta / LinkedIn reklam yönetimi",
+      "Topluluk yönetimi (mesaj ve yorum)",
+      "Aylık strateji toplantısı"
+     ],
+     "cta": "teklif",
+     "form": "Sosyal Medya Danışmanlığı"
+    },
+    {
+     "name": "Kurumsal",
+     "price": 44900,
+     "unit": "ay · tüm kanallar",
+     "features": [
+      "Sektör liderliği (LinkedIn) içerikleri",
+      "Video çekim planı ve kurgu",
+      "Reklam + web dönüşüm takibi",
+      "Haftalık raporlama"
+     ],
+     "cta": "teklif",
+     "form": "Sosyal Medya Danışmanlığı"
+    }
+   ]
+  },
+  {
+   "id": "otel",
+   "name": "Otel & POS",
+   "note": "Otel paketleri 14 gün ücretsiz denenebilir. Donanım (tablet, yazıcı) ayrıca tekliflendirilir.",
+   "items": [
+    {
+     "name": "Adisyon & POS",
+     "price": 1490,
+     "unit": "ay · tek işletme",
+     "features": [
+      "Masa, sipariş ve mutfak yazıcısı",
+      "Garson mobil uygulaması",
+      "Gün sonu ve ürün raporları",
+      "Restoran, kafe ve bar için"
+     ],
+     "cta": "trial",
+     "seg": "otel"
+    },
+    {
+     "name": "Otel PMS + POS",
+     "price": 4990,
+     "unit": "ay · 40 odaya kadar",
+     "features": [
+      "Ön büro, rezervasyon, kat hizmetleri",
+      "POS harcamaları oda folyosuna",
+      "Akıllı minibar ve stok takibi",
+      "Doluluk ve gelir raporları"
+     ],
+     "cta": "trial",
+     "seg": "otel"
+    },
+    {
+     "name": "Otel Premium",
+     "price": 9990,
+     "unit": "ay · 40+ oda / zincir",
+     "features": [
+      "Amadeus / kanal yöneticisi entegrasyonu",
+      "Çoklu tesis ve merkezi raporlama",
+      "Spa, etkinlik ve departman gelirleri",
+      "Atanmış destek uzmanı"
+     ],
+     "cta": "randevu"
+    }
+   ]
+  }
+ ],
+ "trainings": [
+  {
+   "id": "t1",
+   "price": 6900,
+   "title": "Jira Nasıl Kullanılır? (Uygulamalı Atölye)",
+   "desc": "Proje kurulumu, Kanban/Scrum panoları, otomasyon kuralları ve raporlama.",
+   "date": "2027-01-16",
+   "time": "10:00",
+   "hours": 6,
+   "dur": "1 gün · 6 saat",
+   "format": "Online",
+   "seats": 20
+  },
+  {
+   "id": "t2",
+   "price": 14900,
+   "title": "Kurumsal Agile & Scrum Dönüşümü",
+   "desc": "Takım rolleri, sprint planlama, retrospektif ve ölçeklenebilir çevik yönetim.",
+   "date": "2027-01-28",
+   "time": "09:30",
+   "hours": 7,
+   "dur": "2 gün · 14 saat",
+   "format": "Kurum içi yüz yüze",
+   "seats": 16
+  },
+  {
+   "id": "t3",
+   "price": 4900,
+   "title": "Yazılım Ekipleri İçin İş Akışı Otomasyonu",
+   "desc": "Jira, Git ve CI/CD ile manuel takip yükünü azaltan otomasyon kurguları.",
+   "date": "2027-02-11",
+   "time": "14:00",
+   "hours": 4,
+   "dur": "4 saat",
+   "format": "Online",
+   "seats": 25
+  },
+  {
+   "id": "t4",
+   "price": 5900,
+   "title": "Şirketler İçin Dijitalleşme ve Otomasyon",
+   "desc": "Tekrarlayan iş süreçlerinin yazılımla hızlandırılması; ihtiyaç analizi ve yol haritası.",
+   "date": "2027-02-25",
+   "time": "10:00",
+   "hours": 5,
+   "dur": "5 saat",
+   "format": "Kurum içi yüz yüze",
+   "seats": 18
+  }
+ ],
+ "milestones": [
+  {
+   "y": "2008",
+   "s": "Kuruluş & özel yazılım",
+   "t": "Ülgen Yazılım, Onur Dikmen liderliğinde kuruldu",
+   "d": "İşletmelerin manuel yürüyen süreçlerini yazılımla ölçeklenebilir kılma vizyonuyla yola çıktık. İlk yıllarda kurumsal veri yönetimi, özel iş yazılımları ve süreç analizi projeleriyle sağlam bir mühendislik temeli attık.",
+   "h": [
+    "Kurumsal yazılım mimarisi ve özel ERP modülleri",
+    "KOBİ ve büyük işletmeler için süreç dijitalleştirme",
+    "Veri odaklı karar destek sistemlerinin ilk sürümleri"
+   ]
+  },
+  {
+   "y": "2012–2019",
+   "s": "Amadeus & turizm",
+   "t": "Amadeus ekosistemi, turizm entegrasyonları ve otel sistemleri",
+   "d": "Küresel turizm teknolojileri lideri Amadeus ekosistemindeki deneyimle rezervasyon motorları, otel yönetim sistemleri, adisyon/POS ve akıllı minibar entegrasyonlarında uzmanlaştık.",
+   "h": [
+    "Amadeus GDS ve dağıtım kanalları entegrasyonu",
+    "Oda hesabına entegre POS, adisyon ve minibar yazılımları",
+    "Yüksek trafikli rezervasyon altyapıları"
+   ]
+  },
+  {
+   "y": "2020–2023",
+   "s": "Agile & Jira dönüşümü",
+   "t": "Aygaz, Petrol Ofisi ve İBB'de Agile/Scrum ve Jira dönüşümü",
+   "d": "Türkiye'nin köklü kurumlarında çevik dönüşüm süreçlerine rehberlik ettik. Agile/Scrum eğitimleri ve Jira iş akışı tasarımlarıyla ekiplerin teslim hızını ve şeffaflığını kalıcı olarak artırdık. Aynı dönemde web, e-ticaret ve sosyal medya danışmanlığına başladık.",
+   "h": [
+    "Kurumsal Agile/Scrum dönüşüm danışmanlığı",
+    "Uygulamalı “Jira nasıl kullanılır?” ekip eğitimleri",
+    "Web, e-ticaret ve sosyal medya danışmanlığı"
+   ]
+  },
+  {
+   "y": "2024–Bugün",
+   "s": "YAPIOS & bulut sistemler",
+   "t": "YAPIOS inşaat SaaS, 3D maliyet simülasyonu ve bulut otel sistemleri",
+   "d": "İnşaat sektöründeki maliyet kontrolü ihtiyacına yanıt olarak geliştirdiğimiz 3D/2D yapı planlama ve maliyet simülasyonu yazılımlarıyla müteahhitlere öngörülebilir bütçe yönetimi sunuyoruz.",
+   "h": [
+    "Kalafatlar ile inşaat maliyet ve süreç dijitalleştirme",
+    "Metraj, hakediş ve fireyi birleştiren simülasyon motoru",
+    "Bulut tabanlı otel ve adisyon sistemleri"
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "AMADEUS",
+   "logo": "",
+   "wide": true,
+   "k": "Turizm & GDS",
+   "d": "Global turizm ve rezervasyon teknolojileri ekosisteminde sistem entegrasyonları, yüksek ölçekli veri akışı ve otel/acente yazılım süreçlerinde deneyim.",
+   "tags": [
+    "Turizm sistemleri",
+    "API & GDS entegrasyonu"
+   ]
+  },
+  {
+   "n": "AYGAZ",
+   "logo": "logos/aygaz.webp",
+   "k": "Agile & süreç",
+   "d": "Kurumsal çevik dönüşümde Agile/Scrum pratiklerinin yaygınlaştırılması, Jira iş akışı optimizasyonu ve ekipler arası teslim hızını artıran danışmanlık.",
+   "tags": [
+    "Agile dönüşüm",
+    "Jira & Scrum"
+   ]
+  },
+  {
+   "n": "PETROL OFİSİ",
+   "logo": "logos/petrol-ofisi.webp",
+   "k": "Kurumsal çeviklik",
+   "d": "Büyük ölçekli operasyon ve teknoloji ekiplerinde Scrum kurulumu, dijital iş takibi otomasyonları ve kurumsal eğitim programları.",
+   "tags": [
+    "Scrum eğitimleri",
+    "Süreç otomasyonu"
+   ]
+  },
+  {
+   "n": "İBB",
+   "logo": "logos/ibb.webp",
+   "k": "Kamu & dijital dönüşüm",
+   "d": "Kamu ölçeğinde ekiplerin çevik çalışma pratiklerine geçişi, Jira ile iş takibinin standartlaştırılması ve eğitim programları.",
+   "tags": [
+    "Kamu dönüşümü",
+    "Jira eğitimleri"
+   ]
+  },
+  {
+   "n": "KALAFATLAR",
+   "logo": "logos/kalafatlar.webp",
+   "k": "İnşaat & maliyet",
+   "d": "İnşaat projelerinde maliyet kontrolü, metraj ve hakediş süreçlerinin dijitalleştirilmesi; simülasyon tabanlı bütçe yönetimi çalışmaları.",
+   "tags": [
+    "İnşaat yazılımı",
+    "Maliyet simülasyonu"
+   ],
+   "wide": true
+  },
+  {
+   "n": "KARTACA",
+   "logo": "logos/kartaca.webp",
+   "k": "Teknoloji iş birliği",
+   "d": "Yazılım geliştirme ve kurumsal teknoloji projelerinde danışmanlık ve iş birliği.",
+   "tags": [
+    "Yazılım geliştirme",
+    "Danışmanlık"
+   ]
+  },
+  {
+   "n": "DEMİRÖREN",
+   "logo": "logos/demiroren.webp",
+   "k": "Kurumsal iş birliği",
+   "d": "Kurumsal süreçlerin dijitalleştirilmesi ve çevik çalışma pratiklerine yönelik danışmanlık iş birliği.",
+   "tags": [
+    "Dijital dönüşüm",
+    "Agile danışmanlık"
+   ]
+  }
+ ]
+}

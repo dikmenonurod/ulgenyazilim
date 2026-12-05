@@ -12,7 +12,7 @@ get_header();
 $ulgen_tel   = ulgen_phone_digits();
 $ulgen_refs  = wp_count_posts( 'ulgen_referans' )->publish;
 $ulgen_sols  = wp_count_posts( 'ulgen_cozum' )->publish;
-$ulgen_chips = ulgen_csv( ulgen_mod( 'founder_chips' ) );
+$ulgen_chips = array_filter( array_map( 'trim', explode( ',', ulgen_mod( 'founder_chips' ) ) ) );
 ?>
 
 <section class="hero" id="top"><div class="wrap">

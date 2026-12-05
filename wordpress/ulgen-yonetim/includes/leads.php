@@ -3,7 +3,7 @@
  * Talepler: demo/teklif, randevu, ücretsiz deneme ve eğitim kayıtları.
  * Formlar admin-ajax ile buraya gelir, "Ülgen Yazılım → Talepler" altında saklanır ve e-postayla bildirilir.
  *
- * @package Ulgen
+ * @package UlgenYonetim
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -42,6 +42,7 @@ function ulgen_lead_fields() {
 		'way'   => __( 'Görüşme şekli', 'ulgen' ),
 		'size'  => __( 'Ekip büyüklüğü', 'ulgen' ),
 		'note'  => __( 'Not', 'ulgen' ),
+		'kvkk'  => __( 'KVKK onayı', 'ulgen' ),
 	);
 }
 
@@ -52,16 +53,16 @@ add_action(
 			'ulgen_talep',
 			array(
 				'labels'       => array(
-					'name'          => __( 'Talepler', 'ulgen' ),
+					'name'          => __( 'Talepler (CRM)', 'ulgen' ),
 					'singular_name' => __( 'Talep', 'ulgen' ),
-					'menu_name'     => __( 'Talepler', 'ulgen' ),
-					'all_items'     => __( 'Talepler', 'ulgen' ),
+					'menu_name'     => __( 'Talepler (CRM)', 'ulgen' ),
+					'all_items'     => __( 'Talepler (CRM)', 'ulgen' ),
 					'edit_item'     => __( 'Talep', 'ulgen' ),
 					'not_found'     => __( 'Henüz talep yok', 'ulgen' ),
 				),
 				'public'       => false,
 				'show_ui'      => true,
-				'show_in_menu' => 'ulgen-yazilim',
+				'show_in_menu' => 'ulgen-panel',
 				'supports'     => array( 'title' ),
 				'capabilities' => array( 'create_posts' => 'do_not_allow' ),
 				'map_meta_cap' => true,
@@ -107,6 +108,14 @@ function ulgen_handle_lead() {
 			$v = sanitize_text_field( mb_substr( $v, 0, 300 ) );
 		}
 		$data[ $k ] = $v;
+	}
+	if ( '1' === ulgen_opt( 'kvkk_required' ) ) {
+		if ( empty( $raw['kvkk'] ) ) {
+			wp_send_json_error( array( 'message' => __( 'Lütfen KVKK onay kutusunu işaretleyin.', 'ulgen' ) ), 400 );
+		}
+		$data['kvkk'] = __( 'Onaylandı', 'ulgen' ) . ' · ' . wp_date( 'Y-m-d H:i' ) . ' · IP ' . $ip;
+	} else {
+		$data['kvkk'] = '';
 	}
 	if ( '' === $data['name'] || ( '' === $data['tel'] && '' === $data['mail'] ) ) {
 		wp_send_json_error( array( 'message' => __( 'Ad ve iletişim bilgisi gerekli.', 'ulgen' ) ), 400 );
@@ -159,6 +168,7 @@ function ulgen_handle_lead() {
 	}
 	wp_mail( ulgen_notify_email(), '[' . get_bloginfo( 'name' ) . '] ' . $title, implode( "\n", $lines ), $headers );
 
+	ulgen_auto_reply( $data );
 	ulgen_whatsapp_notify( $title, $data );
 	ulgen_webhook_notify( $id, $type, $data );
 
@@ -334,8 +344,8 @@ add_action(
  * @param array  $data  Talep alanları.
  */
 function ulgen_whatsapp_notify( $title, $data ) {
-	$phone = preg_replace( '/\D/', '', ulgen_mod( 'wa_notify_phone' ) );
-	$key   = trim( ulgen_mod( 'wa_notify_key' ) );
+	$phone = preg_replace( '/\D/', '', ulgen_opt( 'wa_notify_phone' ) );
+	$key   = trim( (string) ulgen_opt( 'wa_notify_key' ) );
 	if ( ! $phone || ! $key ) {
 		return;
 	}
@@ -360,7 +370,7 @@ function ulgen_whatsapp_notify( $title, $data ) {
  * İsteğe bağlı webhook (Zapier, Make, n8n, Twilio/WhatsApp Cloud API akışları için).
  */
 function ulgen_webhook_notify( $id, $type, $data ) {
-	$hook = esc_url_raw( ulgen_mod( 'notify_webhook' ) );
+	$hook = esc_url_raw( ulgen_opt( 'notify_webhook' ) );
 	if ( ! $hook ) {
 		return;
 	}
@@ -374,3 +384,51 @@ function ulgen_webhook_notify( $id, $type, $data ) {
 		)
 	);
 }
+
+/**
+ * Talep sahibine otomatik yanıt.
+ *
+ * @param array $data Talep alanları.
+ */
+function ulgen_auto_reply( $data ) {
+	if ( '1' !== ulgen_opt( 'auto_reply' ) || ! is_email( $data['mail'] ) ) {
+		return;
+	}
+	$map  = array(
+		'{ad}'      => $data['name'],
+		'{firma}'   => $data['co'],
+		'{konu}'    => $data['topic'] ? $data['topic'] : __( 'bilgi', 'ulgen' ),
+		'{telefon}' => ulgen_opt( 'phone' ),
+	);
+	$subj = strtr( (string) ulgen_opt( 'auto_reply_subject' ), $map );
+	$body = strtr( (string) ulgen_opt( 'auto_reply_body' ), $map );
+	wp_mail( $data['mail'], $subj, $body, array( 'Reply-To: ' . ulgen_notify_email() ) );
+}
+
+/** WordPress Başlangıç ekranına son talepler kutusu. */
+add_action(
+	'wp_dashboard_setup',
+	function () {
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			return;
+		}
+		wp_add_dashboard_widget(
+			'ulgen_leads_widget',
+			__( 'Ülgen — son talepler', 'ulgen' ),
+			function () {
+				$leads = get_posts( array( 'post_type' => 'ulgen_talep', 'numberposts' => 6, 'post_status' => 'any' ) );
+				if ( ! $leads ) {
+					echo '<p>' . esc_html__( 'Henüz talep yok.', 'ulgen' ) . '</p>';
+					return;
+				}
+				$st = ulgen_lead_statuses();
+				echo '<ul>';
+				foreach ( $leads as $l ) {
+					$s = get_post_meta( $l->ID, '_lead_status', true );
+					echo '<li><a href="' . esc_url( get_edit_post_link( $l->ID ) ) . '">' . esc_html( $l->post_title ) . '</a> <span style="color:#646970">· ' . esc_html( ( isset( $st[ $s ] ) ? $st[ $s ] : '' ) . ' · ' . human_time_diff( get_post_time( 'U', true, $l ) ) ) . '</span></li>';
+				}
+				echo '</ul><p><a class="button" href="' . esc_url( admin_url( 'edit.php?post_type=ulgen_talep' ) ) . '">' . esc_html__( 'Tüm talepler', 'ulgen' ) . '</a></p>';
+			}
+		);
+	}
+);

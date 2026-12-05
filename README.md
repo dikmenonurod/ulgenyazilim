@@ -20,13 +20,25 @@ Projeler, demo adresleri (`demoUrl`), eğitim takvimi, tarihçe ve referanslar `
 - Referanslar: Amadeus, Aygaz, Petrol Ofisi, İBB, Kalafatlar, Kartaca, Demirören (logolar için `logos/README.md`)
 - Kartvizit tarzı iletişim ve WhatsApp'a iletilen demo talep formu
 
-## WordPress teması
+## WordPress teması ve Ülgen Yönetim eklentisi
 
-`wordpress/ulgen-yazilim.zip` — WordPress'e doğrudan yüklenebilen tema (kaynak: `wordpress/ulgen-yazilim/`).
+| Dosya | Ne işe yarar |
+|---|---|
+| `wordpress/ulgen-yazilim.zip` | Tema. İçinde Ülgen Yönetim eklentisi gömülü gelir; tek başına yüklemek yeterlidir. |
+| `wordpress/ulgen-yonetim.zip` | Bağımsız eklenti (isteğe bağlı). Tema değiştirseniz de içeriği yönetmeye devam etmek için. |
 
-1. WordPress paneli → Görünüm → Temalar → Yeni ekle → Tema yükle → `ulgen-yazilim.zip` → Şimdi kur → Etkinleştir.
-2. Etkinleştirildiği anda örnek içerik ve logolar yüklenir; ana sayfa bu sitenin aynısı olarak açılır.
-3. Tüm içerik sol menüdeki **Ülgen Yazılım** bölümünden yönetilir: Talepler, Çözümler, SaaS Segmentleri, SaaS Paketleri, Hizmet Fiyatları, Eğitim Takvimi, Tarihçe, Referanslar.
-4. Metinler, iletişim bilgileri, kurucu fotoğrafı ve bildirim ayarları: Görünüm → Özelleştir → Ülgen Yazılım.
+Kaynaklar: `wordpress/ulgen-yazilim/` (tema), `wordpress/ulgen-yonetim/` (eklenti). Paketleri yeniden üretmek için `wordpress/build.sh`.
 
-Formlardan gelen demo, randevu, deneme ve eğitim talepleri panelde saklanır, `dikmenonur@gmail.com` adresine e-postayla bildirilir ve CallMeBot anahtarı girildiğinde WhatsApp'a da iletilir. Ayrıntılar: `wordpress/ulgen-yazilim/readme.txt`.
+### Kurulum
+1. Görünüm → Temalar → Yeni ekle → Tema yükle → `ulgen-yazilim.zip` → Şimdi kur → Etkinleştir.
+2. Demo içerik ve referans logoları otomatik yüklenir; ana sayfa hemen hazırdır.
+3. Sol menüde **Ülgen Panel** açılır.
+
+### Ülgen Panel
+- **Genel Bakış** — talep sayıları, içerik kısayolları, WhatsApp bildirim kurulumu
+- **Talepler (CRM)** — demo/teklif, randevu, ücretsiz deneme ve eğitim kayıtları; durum takibi, CSV indirme
+- **Çözümler & Demolar**, **Paket Segmentleri**, **SaaS Paketleri**, **Hizmet & Eğitim Fiyatları**, **Eğitim Takvimi**, **Tarihçe**, **Referanslar & Logolar** — liste alanları satır ekle/sil/sürükle, logo ve görsel yükleme, kayıt kopyalama
+- **Ayarlar** — iletişim; bildirimler (e-posta `dikmenonur@gmail.com`, WhatsApp/CallMeBot, webhook, otomatik yanıt); vurgu rengi, WhatsApp düğmesi, özel CSS; KVKK onayı; Analytics/Pixel kodları; bakım modu
+- **Demo İçe Aktar** — bölüm seçerek demo yükleme veya silip yeniden yükleme, JSON yedek alma ve geri yükleme
+
+Metinler (giriş başlığı, hakkımızda, kurucu fotoğrafı, randevu saatleri): Görünüm → Özelleştir → Ülgen Yazılım.

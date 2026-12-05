@@ -3,8 +3,8 @@ Theme Name: Ülgen Yazılım
 Theme URI: https://github.com/dikmenonurod/ulgenyazilim
 Author: Ülgen Yazılım — Onur Dikmen
 Author URI: https://ulgenyasilim.com.tr
-Description: Ülgen Yazılım kurumsal teması. Etkinleştirildiği anda tanıtım sitesi hazır gelir: çözüm ve demo vitrini, YAPIOS SaaS paketleri (aylık/yıllık, 14 gün deneme), eğitim ve hizmet fiyatları, eğitim takvimi, referanslar ve kartvizit tarzı iletişim. Tüm içerik WordPress panelindeki "Ülgen Yazılım" menüsünden, metin ve iletişim bilgileri Görünüm → Özelleştir'den yönetilir. Demo, randevu, deneme ve eğitim talepleri panelde "Talepler" altında toplanır ve e-postayla bildirilir.
-Version: 1.0.0
+Description: Ülgen Yazılım kurumsal teması. Etkinleştirildiği anda tanıtım sitesi hazır gelir: çözüm ve demo vitrini, YAPIOS SaaS paketleri (aylık/yıllık, 14 gün deneme), eğitim ve hizmet fiyatları, eğitim takvimi, referanslar ve kartvizit tarzı iletişim. Tüm içerik "Ülgen Panel" menüsünden (Ülgen Yönetim eklentisi, tema içinde hazır gelir) yönetilir: talepler (CRM), paketler, referans logoları, demo içe aktarma, JSON yedek, özel CSS, KVKK onayı, WhatsApp/e-posta bildirimleri ve bakım modu.
+Version: 1.1.0
 Requires at least: 6.2
 Tested up to: 6.9
 Requires PHP: 7.4
