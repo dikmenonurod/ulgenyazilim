@@ -20,6 +20,14 @@ Projeler, demo adresleri (`demoUrl`), eğitim takvimi, tarihçe ve referanslar `
 - Referanslar: Amadeus, Aygaz, Petrol Ofisi, İBB, Kalafatlar, Kartaca, Demirören (logolar için `logos/README.md`)
 - Kartvizit tarzı iletişim ve WhatsApp'a iletilen demo talep formu
 
+## Yayına alma (Docker)
+
+Depo kök klasöründeki `Dockerfile`, statik siteyi (index.html, assets/, logos/) nginx ile sunar. WordPress dosyaları imaja girmez.
+
+- Port: varsayılan 80; platform `PORT` ortam değişkeni verirse o kullanılır.
+- Sağlık kontrolü: `/healthz`
+- Platform ayarı: Build türü **Dockerfile**, Dockerfile yolu `Dockerfile` (kök), ek komut gerekmez.
+
 ## WordPress teması ve Ülgen Yönetim eklentisi
 
 | Dosya | Ne işe yarar |
