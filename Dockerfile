@@ -1,6 +1,10 @@
 # Ülgen Yazılım — statik tanıtım sitesi (nginx)
 # Port: PORT ortam değişkeni (varsayılan 80). Platform farklı bir port verirse otomatik kullanılır.
-FROM nginx:1.27-alpine
+# Kararlı nginx dalı; her derlemede güncel Alpine tabanı gelir.
+FROM nginx:stable-alpine
+
+# Tabandaki sistem paketlerini yamalı sürümlerine yükselt (OpenSSL/libcrypto3, brotli-libs vb.)
+RUN apk upgrade --no-cache
 
 ENV PORT=80
 COPY deploy/default.conf.template /etc/nginx/templates/default.conf.template
