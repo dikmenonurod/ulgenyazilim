@@ -13,6 +13,7 @@ COPY deploy/default.conf.template /etc/nginx/templates/default.conf.template
 COPY index.html /usr/share/nginx/html/index.html
 COPY assets/ /usr/share/nginx/html/assets/
 COPY logos/ /usr/share/nginx/html/logos/
+COPY favicon.ico favicon.svg favicon-32.png apple-touch-icon.png icon-192.png icon-512.png site.webmanifest /usr/share/nginx/html/
 
 EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=3s --retries=3 CMD wget -qO- "http://127.0.0.1:${PORT}/healthz" || exit 1

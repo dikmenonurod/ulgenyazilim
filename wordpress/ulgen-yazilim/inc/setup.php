@@ -91,6 +91,14 @@ add_action(
 	'wp_head',
 	function () {
 		echo '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
+		// Site simgesi: Ayarlar → Genel → Site simgesi yüklenmediyse temanın koç amblemi kullanılır.
+		if ( ! has_site_icon() ) {
+			$i = ULGEN_URI . '/assets/icons/';
+			echo '<link rel="icon" href="' . esc_url( $i . 'favicon.ico' ) . '" sizes="any">' . "\n";
+			echo '<link rel="icon" href="' . esc_url( $i . 'favicon.svg' ) . '" type="image/svg+xml">' . "\n";
+			echo '<link rel="apple-touch-icon" href="' . esc_url( $i . 'apple-touch-icon.png' ) . '">' . "\n";
+		}
+		echo '<meta name="theme-color" content="#0a8a5f">' . "\n";
 		// SEO eklentisi (Yoast, Rank Math, AIOSEO) yoksa ana sayfaya açıklama ekle.
 		if ( is_front_page() && ! defined( 'WPSEO_VERSION' ) && ! class_exists( 'RankMath' ) && ! defined( 'AIOSEO_VERSION' ) ) {
 			$desc = get_bloginfo( 'description' );
